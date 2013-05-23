@@ -18,7 +18,7 @@ Edit the CKAN entry to add a "key"=`namespace` and "value" of, e.g., `http://dat
 
 <img alt="entering the namespace" src="https://raw.github.com/timrdf/lodcloud/master/doc/ckan-metadata-entry/ckan-metadata-entry-namespace.png" width="75%"/>
 
-An appropriate RDF expression of the same information would look like:
+An appropriate RDF expression of the same information would look like the following:
 
 ```
 @prefix void:     <http://rdfs.org/ns/void#> .
