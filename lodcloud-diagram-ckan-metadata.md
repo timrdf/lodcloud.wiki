@@ -12,6 +12,6 @@ This page describes how to assert the metadata that the lodcould diagram require
 
 #### Namespace
 
-<img alt="entering the namespace" src="https://raw.github.com/timrdf/lodcloud/master/doc/ckan-metadata-entry/ckan-metadata-entry-namespace.png"/>
+<img alt="entering the namespace" src="https://raw.github.com/timrdf/lodcloud/master/doc/ckan-metadata-entry/ckan-metadata-entry-namespace.png" width="50%"/>
 
 ### What is next
