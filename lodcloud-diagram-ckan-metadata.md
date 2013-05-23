@@ -6,8 +6,12 @@
 
 ### What we will cover
 
+This page describes how to assert the metadata that the lodcould diagram requires.
 
 ### Let's get to it
 
+#### Namespace
+
+<img alt="entering the namespace" src="https://raw.github.com/timrdf/lodcloud/master/doc/ckan-metadata-entry/ckan-metadata-entry-namespace.png"/>
 
 ### What is next
