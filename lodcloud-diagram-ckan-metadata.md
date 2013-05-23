@@ -13,7 +13,7 @@ This page describes how to assert the metadata that the lodcould diagram require
 
 #### Namespace
 
-A URI that is a common string prefix of all the entity URIs in a void:Dataset [[VoID](http://vocab.deri.ie/void#uriSpace)]. For example, `http://data.example.org/id/person/joe` and `http://data.example.org/id/farm/sunnydale-fresh` are two URIs that share the namespace `http://data.example.org/id/`.
+_A URI that is a common string prefix of all the entity URIs in a void:Dataset_ [[VoID](http://vocab.deri.ie/void#uriSpace)]. For example, `http://data.example.org/id/person/joe` and `http://data.example.org/id/farm/sunnydale-fresh` are two URIs that share the namespace `http://data.example.org/id/`.
 
 Edit the CKAN entry to add a "key"=`namespace` and "value" of, e.g., `http://data.example.org/id/`. For example, the following screen shot shows adding a namespace at http://datahub.io/dataset/edit/bio2rdf-chebi :
 
