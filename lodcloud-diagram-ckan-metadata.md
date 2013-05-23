@@ -3,7 +3,7 @@
 * [validator.lod-cloud.net/validate](http://validator.lod-cloud.net/validate.php) will check a [datahub.io](http://datahub.io) dataset for the metadata expected by the [LODCloud diagram](http://lod-cloud.net/).
 * Both [validator.lod-cloud.net/levels](http://validator.lod-cloud.net/levels.html) and a W3C [wiki page](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation#CKAN_resource_links) attempt to describe what metadata should be provided (and how).
 * I [ramble](https://github.com/timrdf/DataFAQs/wiki/CKAN) at length about my experiences using CKAN.
-* [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) is a SADI service (or command line) that will return an RDF description of any CKAN dataset. It's results are much nicer than that provided by default CKAN installations and by datahub.io.
+* [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) is a [SADI](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework) service (or command line) that will return an RDF description of any CKAN dataset. It's results are much nicer than that provided by default CKAN installations and by datahub.io.
 
 ### What we will cover
 
