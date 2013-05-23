@@ -31,4 +31,8 @@ An appropriate RDF expression of the same information would look like the follow
 .
 ```
 
+#### SPARQL Endpoint
+
+Add a [ckan] Resource with "format"=`api/sparql` and "name"=`SPARQL Endpoint` and "URL" of the SPARQL endpoint.
+
 ### What is next
