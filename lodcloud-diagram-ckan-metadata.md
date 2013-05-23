@@ -30,5 +30,4 @@ An appropriate RDF expression of the same information would look like:
 .
 ```
 
-
 ### What is next
