@@ -8,7 +8,7 @@ This page describes the tagging convention used for https://github.com/timrdf/lo
 
 ### Let's get to it
 
-#### "of" tags and "was" tags
+#### "of" and "was" tags
 
 "of" tags indicate the kind of problem spotted, while "was" is a qualifier of the problem.
 
