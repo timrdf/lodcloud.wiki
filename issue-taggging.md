@@ -1,7 +1,10 @@
 ### What is first
 
+
+
 ### What we will cover
 
+This page describes the tagging convention used for https://github.com/timrdf/lodcloud/issues
 
 ### Let's get to it
 
