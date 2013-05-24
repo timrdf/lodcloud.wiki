@@ -1,6 +1,6 @@
 ### What is first
 
-
+We're using https://github.com/timrdf/lodcloud/issues to track issues in the [LOD Cloud](http://linkeddata.org).
 
 ### What we will cover
 
