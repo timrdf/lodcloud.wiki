@@ -1,2 +1,2 @@
 * [[lodcloud diagram ckan metadata]] describes how to update a CKAN dataset entry to suit the requirements of the lodcloud diagram.
-* [[issue taggging]]
+* [[issue taggging]] to better understand the broader themes that Linked Data consumers and produces face in real-world practice.
