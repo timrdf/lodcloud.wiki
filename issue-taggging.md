@@ -20,6 +20,8 @@ For example, an issue tagged `of ckan metadata namespace` and `was missing`, as 
 
 For example, when trying to resolve an issue tagged `of ckan metadata namespace` and `was missing`, the maintainer `faced ckan login forgotten`.
 
+"assistance" tags indicate whether or not the maintainer asked the reporter for help to fix the indicated problem ("of" tags). Either `assistance needed` or `assistance not needed`.
+
 #### "also" tags
 
 "also" tags indicate additional problems that were spotted and fixed while attempting to resolve the original problem ("of" tags).
