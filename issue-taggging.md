@@ -1,0 +1,28 @@
+### What is first
+
+### What we will cover
+
+
+### Let's get to it
+
+#### "of" tags and "was" tags
+
+"of" tags indicate the kind of problem spotted, while "was" is a qualifier of the problem.
+
+For example, an issue tagged `of ckan metadata namespace` and `was missing`, as opposed to an issue tagged `of ckan metadata namespace` and `was malformed`.
+
+#### "faced" and "assistance" tags
+
+"faced" tags indicate the kind of "sub-issue" that was faced when attempting to resolve the original problem ("of" tags).
+
+For example, when trying to resolve an issue tagged `of ckan metadata namespace` and `was missing`, the maintainer `faced ckan login forgotten`.
+
+#### "also" tags
+
+"also" tags indicate additional problems that were spotted and fixed while attempting to resolve the original problem ("of" tags).
+
+#### "ifixed" tag
+
+Used if the person finding the error fixed it themselves.
+
+### What is next
