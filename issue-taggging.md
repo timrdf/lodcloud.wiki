@@ -4,7 +4,7 @@ We're using https://github.com/timrdf/lodcloud/issues to track issues in the [LO
 
 ### What we will cover
 
-This page describes the tagging convention used for https://github.com/timrdf/lodcloud/issues.
+This page describes the tagging convention used for https://github.com/timrdf/lodcloud/issues. We're developing the tagging scheme to understand broader themes that Linked Data consumers and produces face in real-world practice.
 
 ### Let's get to it
 
