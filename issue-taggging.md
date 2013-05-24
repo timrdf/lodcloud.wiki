@@ -24,7 +24,7 @@ For example, when trying to resolve an issue tagged `of ckan metadata namespace`
 
 #### "also" tags
 
-"also" tags indicate additional problems that were spotted and fixed while attempting to resolve the original problem ("of" tags).
+"also" tags indicate additional problems that were spotted and fixed while attempting to resolve the original problem ("of" tags). For example, a maintainer added a link to a SPARQL endpoint (`also ckan metadata sparql`) when notified of a instance namespace problem (`of ckan metadata namespace` and `was missing`). In this real example, the maintainer also needed help to enter the SPARQL endpoint into the CKAN entry (`assistance needed`).
 
 #### "ifixed" tag
 
