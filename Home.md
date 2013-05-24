@@ -1,2 +1,2 @@
 * [[lodcloud diagram ckan metadata]] describes how to update a CKAN dataset entry to suit the requirements of the lodcloud diagram.
-* [issues](https://github.com/timrdf/lodcloud/issues) tracks the issues that I've found among the LOD Cloud, classified according to the type of issue, whether the maintainer needed assistance (or not), and whether the maintainer fixed more than what was identified (or not). I expect more categories to arise as we go along.
+* [[issue taggging]]
