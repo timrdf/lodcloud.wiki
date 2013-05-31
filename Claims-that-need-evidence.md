@@ -1,4 +1,4 @@
-"the number of links in past work is actually quite small as a percentage of the total set of objects that have been published" -[Szekely 2013](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
+"the number of links [out of a dataset] in past work is actually quite small as a percentage of the total set of objects that have been published" -[Szekely 2013](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
 
 "we chose [an ontology] because it maximizes compatibility with a large number of existing museum LOD datasets" -[Szekely 2013](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
 
