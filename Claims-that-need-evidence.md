@@ -1,6 +1,6 @@
 #### On size
 
-"Since the launch of lingvoj.org in 2007, the linked data cloud has grown at a steady pace, and a growing number of URI sets have been published to identify human languages." [Bernard Vatant](http://datahub.io/dataset/lingvoj)
+"Since the launch of lingvoj.org in 2007, the linked data cloud has grown at a steady pace, and a growing number of URI sets have been published to identify human languages." -[Bernard Vatant](http://datahub.io/dataset/lingvoj)
 
 #### On connectivity
 
