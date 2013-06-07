@@ -2,7 +2,7 @@
 
 "Since the launch of lingvoj.org in 2007, the linked data cloud has grown at a steady pace, and a growing number of URI sets have been published to identify human languages." -[Bernard Vatant](http://datahub.io/dataset/lingvoj)
 
-"While the Linked Open Data cloud keeps expanding" [2013 RDF Validation Workshop](https://www.w3.org/2012/12/rdf-val/Overview.php)
+"While the Linked Open Data cloud keeps expanding" -[2013 RDF Validation Workshop](https://www.w3.org/2012/12/rdf-val/Overview.php)
 
 #### On connectivity
 
