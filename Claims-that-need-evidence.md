@@ -18,6 +18,8 @@
 
 "for the single-point-of-access it seems that automatic interlinking yields a high number of semantic links, however of rather shallow quality." -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
 
+"not only the number of triples is relevant, but also how the datasets both internally and externally are interlinked." -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
+
 #### On interoperability
 
 "we chose [a particular ontology] because it maximizes compatibility with a large number of existing museum LOD datasets" -[Szekely 2013](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
