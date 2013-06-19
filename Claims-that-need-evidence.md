@@ -16,5 +16,5 @@
 
 #### On distributedness
 
-"The LOD Dataset can roughly be partitioned into two distinct types of datasets, namely (i) **single-point-of-access** datasets, such as DBpedia aor GeoNames, and (ii) **distributed** datasets (e.g. the FOAF-o-sphere or SIOC-land)" -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
+"The LOD Dataset can roughly be partitioned into two distinct types of datasets, namely (i) **single-point-of-access datasets**, such as DBpedia aor GeoNames, and (ii) **distributed datasets** (e.g. the FOAF-o-sphere or SIOC-land)" -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
 
