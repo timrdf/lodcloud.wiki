@@ -12,6 +12,8 @@
 
 "The LOD Dataset is a sparse directed acyclic graph; only a few number of links (compared to the overall number of nodes) exist." -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
 
+"some 2*10^-3 interlinks per described person have been found [from a FOAF crawl to other datasets]." -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
+
 "The proportion of *indirect* links from a person to another (using foaf:knows and rdfs:seeAlso) is higher than *direct* links (through a single foaf:knows)." -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
 
 #### On interoperability
