@@ -16,6 +16,8 @@
 
 "The proportion of *indirect* links from a person to another (using foaf:knows and rdfs:seeAlso) is higher than *direct* links (through a single foaf:knows)." -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
 
+"for the single-point-of-access it seems that automatic interlinking yields a high number of semantic links, however of rather shallow quality." -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
+
 #### On interoperability
 
 "we chose [a particular ontology] because it maximizes compatibility with a large number of existing museum LOD datasets" -[Szekely 2013](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
