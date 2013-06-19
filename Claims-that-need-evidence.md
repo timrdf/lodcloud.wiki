@@ -6,6 +6,8 @@ The LOD Cloud had 2 billion triples and 3 million interlinks among 34 datasets o
 
 "While the Linked Open Data cloud keeps expanding" -[2013 RDF Validation Workshop](https://www.w3.org/2012/12/rdf-val/Overview.php)
 
+"[can] the density of the overall graph be used to make a statement regarding its size?" -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
+
 #### On connectivity
 
 "the number of links [out of a dataset] in past work is actually quite small as a percentage of the total set of objects that have been published" -[Szekely 2013](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
