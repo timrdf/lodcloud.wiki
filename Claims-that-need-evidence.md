@@ -14,3 +14,7 @@
 
 "we chose [a particular ontology] because it maximizes compatibility with a large number of existing museum LOD datasets" -[Szekely 2013](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
 
+#### On distributedness
+
+"The LOD Dataset can roughly be partitioned into two distinct types of datasets, namely (i) single-point-of-access datasets, such as DBpedia aor GeoNames, and (ii) distributed datasets (e.g. the FOAF-o-sphere or SIOC-land)" -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
+
