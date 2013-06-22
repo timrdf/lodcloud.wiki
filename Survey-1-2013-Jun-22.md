@@ -10,10 +10,12 @@ How much overlap?
 
 #### To lodcloud publishers
 
-1) Was your production of <dataset> done under a project with a finite funding
+1) Was <dataset> produced under a project with a particular source of funding? If so, is it still funded?
 
-2) Are you still maintaining this dataset?
+2) Do you still maintain this dataset?
 
 #### To lod tag publishers
 
 1) Does the tag 'lod' on dataset <dataset> mean Linked Open Data?
+
+2) Did you tag <dataset> 'lod' with the intent to become part of the "lodcloud group", the one used to create the LOD Cloud Diagram?
