@@ -26,4 +26,4 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 2) Do you still maintain this dataset?
 
-3) Would you like a new version of the LOD Cloud Diagram (http://lod-cloud.net/) to be produced?
+3) Would you like a new version of the LOD Cloud Diagram (http://lod-cloud.net) to be produced?
