@@ -29,7 +29,7 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 #### To all publishers
 
-1) What kind of organization produced dataset **dataset** (e.g., academic, commercial, personal, etc.)? Feel free to list all that apply.
+1) What kind of organization produced dataset **dataset** (e.g., academic, commercial, government, personal, etc.)? Feel free to list all that apply.
 
 2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, or are they publicly available?
 
