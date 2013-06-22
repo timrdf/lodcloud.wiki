@@ -12,7 +12,8 @@ How much overlap?
 
 The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation) datasets that survey the lod datasets:
 * [how-o-is-lod](https://github.com/timrdf/lodcloud/tree/master/data/source/us/how-o-is-lod/version/faqt-brick) gathers the VoID metadata for the 337 lodcloud datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
-* [lod-tag](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lod-tag/version/faqt-brick) gathers the VoID metadata for the 902 lod tag datasets.
+* [lod-tag](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lod-tag/version/faqt-brick) gathers the VoID metadata for the 902 lod tag datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
+
 
 #### To lodcloud publishers
 
