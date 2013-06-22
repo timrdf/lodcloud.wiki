@@ -28,7 +28,7 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, or are they publicly available?
 
-3) Did you publish a paper based on the dataset **dataset**?
+3) Did you publish a paper based on the dataset **dataset**? Feel free to list as many as you like.
 
 4) Is the dataset **dataset** still being maintained? If not, why not (e.g., project funding ended, achieved objective, lost interest, etc.)?
 
