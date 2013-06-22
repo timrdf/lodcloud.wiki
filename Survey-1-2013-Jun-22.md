@@ -36,4 +36,4 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 6) What factors would make it easy or difficult to reproduce the same dataset (e.g., availability of the original data, provenance available within the Linked Data itself, domain expertise, thoroughness of documentation, and the tools that were used). 
 
-7) Would you like a new version of the LOD Cloud Diagram (http://lod-cloud.net) to be produced?
+7) Would you like a new version of the LOD Cloud Diagram (http://lod-cloud.net) to be produced? Why?
