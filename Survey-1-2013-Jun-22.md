@@ -25,3 +25,5 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 1) Was **dataset** produced under a project with a particular source of funding? If so, is it still funded?
 
 2) Do you still maintain this dataset?
+
+3) Would you like a new version of the LOD Cloud Diagram to be produced?
