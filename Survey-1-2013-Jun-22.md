@@ -33,3 +33,5 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 2) Did you publish a paper based on the dataset **dataset**?
 
 3) Is the dataset **dataset** still being maintained? If not, why not?
+
+4) On a scale from 1 to 10, where 1 is most difficult and 10 is easiest, how easy do you think it would be for  another expert developer to reproduce the Linked Data in dataset **dataset**? Please consider the availability of the original data, as well as the tools that you used.
