@@ -22,6 +22,8 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 #### To publishers of datasets in the "lodcloud group"
 
+1) On a scale from 1 (most difficult) to 10 (very easy), how easy do you think it was to fulfill the lodcloud group's metadata requirements for the dataset **dataset**?
+
 #### To all publishers
 
 1) What kind of organization produced dataset **dataset** (e.g., academic, commercial, personal, etc.)? Feel free to list all that apply.
