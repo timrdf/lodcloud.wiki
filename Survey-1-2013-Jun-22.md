@@ -14,15 +14,14 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 * [how-o-is-lod](https://github.com/timrdf/lodcloud/tree/master/data/source/us/how-o-is-lod/version/faqt-brick) gathers the VoID metadata for the 337 lodcloud datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
 * [lod-tag](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lod-tag/version/faqt-brick) gathers the VoID metadata for the 902 lod tag datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
 
+#### To publishers of datasets tagged "lod" (but are not part of the lodcloud group)
 
-#### To lodcloud publishers
+1) Does the tag 'lod' on the dataset **dataset** mean "Linked Open Data"?
+
+2) Did you tag the dataset **dataset** with "lod" with an interest to become part of the "lodcloud group" http://datahub.io/group/lodcloud, the one used to create the LOD Cloud Diagram?
+
+#### To publishers of datasets in the "lodcloud group"
 
 1) Was **dataset** produced under a project with a particular source of funding? If so, is it still funded?
 
 2) Do you still maintain this dataset?
-
-#### To lod tag publishers
-
-1) Does the tag 'lod' on dataset <dataset> mean Linked Open Data?
-
-2) Did you tag **dataset** 'lod' with the intent to become part of the "lodcloud group", the one used to create the LOD Cloud Diagram?
