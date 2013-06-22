@@ -4,7 +4,7 @@
 
 #### Arrangement
 
-There are 337 [lodcloud datasets](http://datahub.io/group/lodcloud) and 902 datasets [tagged 'lod'](http://datahub.io/dataset?tags=lod).
+There are 337 [lodcloud datasets](http://datahub.io/group/lodcloud) and 902 [datasets tagged 'lod'](http://datahub.io/dataset?tags=lod).
 
 How much overlap?
 
