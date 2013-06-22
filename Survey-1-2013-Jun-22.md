@@ -32,6 +32,6 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 4) Is the dataset **dataset** still being maintained? If not, why not (e.g., project funding ended, achieved objective, lost interest, etc.)?
 
-5) On a scale from 1 (most difficult) to 10 (very easy), how easy do you think it would be for  another expert developer to reproduce the Linked Data in dataset **dataset**? Please consider the availability of the original data, provenance available within the Linked Data, thoroughness of documentation, andy the tools that were used. What factors would make reproducing it easy or difficult?
+5) On a scale from 1 (most difficult) to 10 (very easy), how easy do you think it would be for  another expert developer to reproduce the Linked Data in dataset **dataset**? What factors would make reproducing it easy or difficult (e.g., availability of the original data, provenance available within the Linked Data, thoroughness of documentation, and the tools that were used). 
 
 6) Would you like a new version of the LOD Cloud Diagram (http://lod-cloud.net) to be produced?
