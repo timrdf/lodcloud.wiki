@@ -26,7 +26,7 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 #### To all publishers
 
-1) What kind of organization was responsible for producing dataset **dataset** (for example, academic, commercial, personal, etc.)?
+1) What kind of organization was responsible for producing dataset **dataset** (e.g., academic, commercial, personal, etc.)?
 
 2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, or are they publicly available?
 
