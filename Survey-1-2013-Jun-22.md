@@ -31,3 +31,5 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 #### To all publishers
 
 1) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, or are they publicly available?
+
+2) Did you publish a paper based on the dataset **dataset**?
