@@ -16,4 +16,4 @@ How much overlap?
 
 #### To lod tag publishers
 
-1) Does the tag 'lod' mean Linked Open Data?
+1) Does the tag 'lod' on dataset <dataset> mean Linked Open Data?
