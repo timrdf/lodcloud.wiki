@@ -18,7 +18,7 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 1) Does the tag 'lod' on the dataset **dataset** mean "Linked Open Data"?
 
-2) Did you tag the dataset **dataset** with "lod" with an interest for it to become part of the "lodcloud group" http://datahub.io/group/lodcloud, the one used to create the LOD Cloud Diagram?
+2) Did you tag the dataset **dataset** "lod" with an interest for it to become part of the "lodcloud group" http://datahub.io/group/lodcloud, the one used to create the LOD Cloud Diagram?
 
 #### To publishers of datasets in the "lodcloud group"
 
