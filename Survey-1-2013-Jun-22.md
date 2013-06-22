@@ -24,8 +24,6 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 1) Was **dataset** produced under a project with a particular source of funding? If so, is it still funded?
 
-2) Do you still maintain this dataset?
-
 3) Would you like a new version of the LOD Cloud Diagram (http://lod-cloud.net) to be produced?
 
 #### To all publishers
@@ -33,3 +31,5 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 1) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, or are they publicly available?
 
 2) Did you publish a paper based on the dataset **dataset**?
+
+3) Is the dataset **dataset** still being maintained? If not, why not?
