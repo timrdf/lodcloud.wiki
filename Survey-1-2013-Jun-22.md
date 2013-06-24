@@ -35,10 +35,12 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 3) Did you publish a paper based on the dataset **dataset**? Feel free to list as many as you like.
 
-4) Is the dataset **dataset** still being maintained? If not, why not (e.g., project funding ended, original objective was achieved, lost interest, etc.)?
+4) Do you know of any applications that use dataset **dataset**? How did you find out about them?
 
-5) On a scale from 1 (most difficult) to 10 (very easy), how easy do you think it would be for  another expert developer to reproduce the Linked Data in dataset **dataset**? 
+5) Is the dataset **dataset** still being maintained? If not, why not (e.g., project funding ended, original objective was achieved, lost interest, etc.)?
 
-6) What factors would make it easy or difficult to reproduce the same dataset (e.g., availability of the original data, provenance available within the Linked Data itself, domain expertise, thoroughness of documentation, and the tools that were used). 
+6) On a scale from 1 (most difficult) to 10 (very easy), how easy do you think it would be for  another expert developer to reproduce the Linked Data in dataset **dataset**? 
 
-7) Would you like to see a new version of the LOD Cloud Diagram (http://lod-cloud.net)? Why or why not?
+7) What factors would make it easy or difficult to reproduce the same dataset (e.g., availability of the original data, provenance available within the Linked Data itself, domain expertise, thoroughness of documentation, and the tools that were used). 
+
+8) Would you like to see a new version of the LOD Cloud Diagram (http://lod-cloud.net)? Why or why not?
