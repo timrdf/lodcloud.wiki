@@ -12,6 +12,8 @@
 
 4) Do you know of any applications that use dataset **dataset**? How did you find out about them?
 
+#### To publishers of datasets tagged "lod", but not part of the lodcloud group
+
 2) Did you tag the dataset **dataset** as "lod" with an interest for it to become part of http://datahub.io/group/lodcloud, the group used to create the LOD Cloud Diagram (http://lod-cloud.net)?
 
 3) Did you try to fulfill the lodcloud group's metadata requirements for the dataset **dataset** (http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)? If so, how easy do you think it was on a scale from 1 (very easy) to 10 (most difficult)?
