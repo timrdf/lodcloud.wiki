@@ -2,7 +2,7 @@
 
 1) Does the tag 'lod' on the dataset **dataset** mean "Linked Open Data"?
 
-2) Did you tag the dataset **dataset** as "lod" with an interest for it to become part of the "lodcloud group" http://datahub.io/group/lodcloud, the one used to create the LOD Cloud Diagram (http://lod-cloud.net)?
+2) Did you tag the dataset **dataset** as "lod" with an interest for it to become part of http://datahub.io/group/lodcloud, the group used to create the LOD Cloud Diagram (http://lod-cloud.net)?
 
 3) Did you try to fulfill the lodcloud group's metadata requirements for the dataset **dataset** (http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)? If so, how easy do you think it was on a scale from 1 (very easy) to 10 (most difficult)?
 
