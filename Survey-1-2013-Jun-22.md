@@ -4,6 +4,10 @@
 
 2) Did you tag the dataset **dataset** as "lod" with an interest for it to become part of the "lodcloud group" http://datahub.io/group/lodcloud, the one used to create the LOD Cloud Diagram (http://lod-cloud.net)?
 
+3) Did you try to fulfill the lodcloud group's metadata requirements for the dataset **dataset** (http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)? If so, how easy do you think it was on a scale from 1 (very easy) to 10 (most difficult)?
+
+4) Did you try the lodcloud validator http://validator.lod-cloud.net/validate.php to help fulfill the lodcloud group's metadata requirements for dataset **dataset**? If so, how helpful was it on a scale from 1 (not helpful) to 10 (very helpful)?
+
 #### To publishers of datasets in the "lodcloud group"
 
 1) On a scale from 1 (very easy) to 10 (most difficult), how easy do you think it was to fulfill the lodcloud group's metadata requirements for the dataset **dataset** (http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)?
