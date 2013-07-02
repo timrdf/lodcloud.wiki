@@ -17,7 +17,7 @@
 
 2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, and are they publicly available?
 
-3) Did you publish a paper based on the dataset **dataset**? Feel free to list as many as you like.
+3) Did you publish any papers based on the dataset **dataset**? Feel free to list as many as you like.
 
 4) Do you know of any applications that use dataset **dataset**? How did you find out about them?
 
