@@ -15,7 +15,7 @@
 
 1) What kind of organization produced dataset **dataset** (e.g., academic, commercial, government, personal, etc.)? Feel free to list all that apply.
 
-2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, or are they publicly available?
+2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, and are they publicly available?
 
 3) Did you publish a paper based on the dataset **dataset**? Feel free to list as many as you like.
 
