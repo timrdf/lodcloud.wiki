@@ -2,6 +2,16 @@
 
 1) Does the tag 'lod' on the dataset **dataset** mean "Linked Open Data"?
 
+#### To all publishers
+
+1) What kind of organization produced dataset **dataset** (e.g., academic, commercial, government, personal, etc.)? Feel free to list all that apply.
+
+2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, and are they publicly available?
+
+3) Did you publish any papers based on the dataset **dataset**? Feel free to list as many as you like.
+
+4) Do you know of any applications that use dataset **dataset**? How did you find out about them?
+
 2) Did you tag the dataset **dataset** as "lod" with an interest for it to become part of http://datahub.io/group/lodcloud, the group used to create the LOD Cloud Diagram (http://lod-cloud.net)?
 
 3) Did you try to fulfill the lodcloud group's metadata requirements for the dataset **dataset** (http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)? If so, how easy do you think it was on a scale from 1 (very easy) to 10 (most difficult)?
@@ -14,16 +24,7 @@
 
 2) On a scale from 1 (not helpful) to 10 (very helpful), how helpful was the lodcloud validator in helping you fulfill the lodcloud group's metadata requirements for dataset **dataset** (http://validator.lod-cloud.net/validate.php)?
 
-
 #### To all publishers
-
-1) What kind of organization produced dataset **dataset** (e.g., academic, commercial, government, personal, etc.)? Feel free to list all that apply.
-
-2) What tools were used to create and publish the dataset **dataset**? Were those tools developed in house, and are they publicly available?
-
-3) Did you publish any papers based on the dataset **dataset**? Feel free to list as many as you like.
-
-4) Do you know of any applications that use dataset **dataset**? How did you find out about them?
 
 5) Is the dataset **dataset** still being maintained? If not, why not (e.g., project funding ended, original objective was achieved, lost interest, etc.)?
 
