@@ -1,3 +1,8 @@
+I'm sending the following questions out to the authors/maintainers/sources of the datahub.io datasets tagged "lod".
+
+I'll post links to the survey dataset and results from this page.
+
+
 #### To publishers of datasets tagged "lod", but not part of the lodcloud group
 
 1) Does the tag 'lod' on the dataset **dataset** mean "Linked Open Data"?
