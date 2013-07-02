@@ -1,7 +1,10 @@
 I'm sending the following questions out to the authors/maintainers/sources of the datahub.io datasets tagged "lod".
 
+## Survey Results
+
 I'll post links to the survey dataset and results from this page.
 
+## Survey Questions
 
 #### To publishers of datasets tagged "lod", but not part of the lodcloud group
 
