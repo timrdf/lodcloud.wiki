@@ -4,6 +4,8 @@ I'm sending the following questions out to the authors/maintainers/sources of th
 
 I'll post links to the survey dataset and results from this page.
 
+[...you and/or your dataset are too hard to find](https://twitter.com/timrdf/status/352534312379351041)
+
 ## Survey Questions
 
 #### To publishers of datasets tagged "lod", but not part of the lodcloud group
