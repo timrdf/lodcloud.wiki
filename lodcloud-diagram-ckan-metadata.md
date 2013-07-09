@@ -1,6 +1,6 @@
 ### What we will cover
 
-This page describes how to assert the metadata that the lodcould diagram requires.
+This page describes how to assert the metadata that the lodcould diagram requires. It is intended to help address [outstanding issues](https://github.com/timrdf/lodcloud/issues?state=open).
 
 ### What is first
 
