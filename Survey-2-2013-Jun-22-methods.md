@@ -10,6 +10,7 @@ This page describes the methods to perform [[Survey 2 2013 Jun 22]].
 * Want to reach back to [[Survey 0 2013 Apr 15 methods]] and reuse [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq).
     * Query didn't have results. [lift-ckan](http://aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/lift-ckan) was specified in [epoch.ttl](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/epoch.ttl#L54)
     * Query works against `faqt-brick/__PIVOT_epoch/2013-06-22/__PIVOT_dataset/datahub.io/dataset/nvs/augmentation-1.rdf`
+    * Pile of jena riot errors when loading `data/source/us/lod-tag/version/2013-06-22/publish/us-lod-tag-2013-06-22.ttl`
 * Want to rerun [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) on the VoID Linkset graph.
 
 ### What is next
