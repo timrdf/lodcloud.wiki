@@ -1,4 +1,4 @@
-I'm sending the following questions out to the authors/maintainers/sources of the [datahub.io datasets tagged "lod"](http://datahub.io/dataset?tags=lod).
+The following survey was sent by email to the authors/maintainers/sources of the [datahub.io datasets tagged "lod"](http://datahub.io/dataset?tags=lod).
 
 ## Survey Results
 
