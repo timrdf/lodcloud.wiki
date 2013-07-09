@@ -11,7 +11,7 @@ This page describes the methods to perform [[Survey 2 2013 Jun 22]].
     * Query didn't have results. [lift-ckan](http://aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/lift-ckan) was specified in [epoch.ttl](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/epoch.ttl#L54)
     * Query works against `faqt-brick/__PIVOT_epoch/2013-06-22/__PIVOT_dataset/datahub.io/dataset/nvs/augmentation-1.rdf`
     * Jena riot errors when loading `data/source/us/lod-tag/version/2013-06-22/publish/us-lod-tag-2013-06-22.ttl`
-    * `_:urlhash38cadfbee07c252cf2a2bc8a9ec94f55urlhash0a062b279c4834dc8d02bf9e2ba09317genid7 <http://www.w3.org/ns/dcat#accessURL> <http://mlode.nlp2rdf.org/sparql?default-graph-uri=http%3A%2F%2Fmlode.nlp2rdf.org&
+    * `<http://www.w3.org/ns/dcat#accessURL> <http://mlode.nlp2rdf.org/sparql?default-graph-uri=http%3A%2F%2Fmlode.nlp2rdf.org&
 query=DESCRIBE+<http%3A%2F%2Flingweb.eva.mpg.de%2Fids%2Flanguage%2F61\u003E&format=text%2Fturtle> .`
 * Want to rerun [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) on the VoID Linkset graph.
 
