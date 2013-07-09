@@ -1,2 +1,2 @@
-* Executed around [data/faqs/lifted-ckan/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/faqs/lifted-ckan/faqt-brick) on laptop.
+* Executed [epoch.ttl](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/epoch.ttl) from [data/faqs/lifted-ckan/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/faqs/lifted-ckan/faqt-brick) on laptop.
 * [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq) -> [dataset-revisions.rq.csv](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq.csv)
