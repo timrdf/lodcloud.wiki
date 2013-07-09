@@ -1,3 +1,13 @@
+### What we will cover
+
 This page describes the methods to perform [[Survey 2 2013 Jun 22]].
 
-Executed [data/source/us/lod-tag/version/faqt-brick/epoch.ttl](https://github.com/timrdf/lodcloud/blob/master/data/source/us/lod-tag/version/faqt-brick/epoch.ttl) as lodcloud user on lodcloud VM.
+### Let's get to it
+
+* Executed [data/source/us/lod-tag/version/faqt-brick/epoch.ttl](https://github.com/timrdf/lodcloud/blob/master/data/source/us/lod-tag/version/faqt-brick/epoch.ttl) as lodcloud user on lodcloud VM.
+* Developed [df-publish-epoch-via-cr.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-publish-epoch-via-cr.sh) to [Situate a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
+
+### What is next
+
+
+
