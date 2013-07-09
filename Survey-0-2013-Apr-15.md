@@ -2,7 +2,7 @@
 
 This survey finds the named graphs in SPARQL endpoints listed for datasets in the [lodcloud group](http://datahub.io/group/lodcloud).
 
-Methods for this survey: [[Survey 0 2013 Apr 15 methods]]
+[Methods for this survey](Survey 0 2013 Apr 15 methods)
 
 ### What is next
 
