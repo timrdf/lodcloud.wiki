@@ -8,6 +8,6 @@ This page describes the methods to perform [[Survey 2 2013 Jun 22]].
 * Developed [df-publish-epoch-via-cr.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-publish-epoch-via-cr.sh) to [Situate a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation).
 * Data published [in graph http://datafaqstest.tw.rpi.edu/source/us/dataset/lod-tag/version/2013-06-22](http://datafaqstest.tw.rpi.edu/graph/http/datafaqstest.tw.rpi.edu/source/us/dataset/lod-tag/version/2013-06-22).
 * Want to reach back to [[Survey 0 2013 Apr 15 methods]] and reuse [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq).
-* Want to rerun [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge)
+* Want to rerun [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) on the VoID Linkset graph.
 
 ### What is next
