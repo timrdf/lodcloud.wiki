@@ -13,7 +13,7 @@ This page describes the methods to perform [[Survey 2 2013 Jun 22]].
     * Jena riot errors when loading `data/source/us/lod-tag/version/2013-06-22/publish/us-lod-tag-2013-06-22.ttl`
     * `<http://www.w3.org/ns/dcat#accessURL> <http://mlode.nlp2rdf.org/sparql?default-graph-uri=http%3A%2F%2Fmlode.nlp2rdf.org&
 query=DESCRIBE+<http%3A%2F%2Flingweb.eva.mpg.de%2Fids%2Flanguage%2F61\u003E&format=text%2Fturtle> .`
-    * Occurs in `2013-06-22/__PIVOT_dataset/datahub.io/dataset/ids/post.nt.rdf` and `2013-06-22/__PIVOT_dataset/datahub.io/dataset/mlsa/post.nt.ttl`
+    * Occurs in `2013-06-22/__PIVOT_dataset/datahub.io/dataset/ids/post.nt.rdf`
 * Want to rerun [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) on the VoID Linkset graph.
 
 ### What is next
