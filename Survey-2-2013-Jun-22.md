@@ -4,6 +4,8 @@
 
 ### What we will cover
 
-[[Survey 2 2013 Jun 22 methods]]
+This survey gathers the named graphs defined in the SPARQL endpoints of any datahub.io dataset tagged "lod".
+
+Methods for this survey: [[Survey 2 2013 Jun 22 methods]]
 
 ### What is next
