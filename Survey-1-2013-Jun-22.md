@@ -45,3 +45,7 @@ I'll post links to the survey dataset and results from this page.
 7) What factors would make it easy or difficult to reproduce the same dataset (e.g., availability of the original data, provenance available within the Linked Data itself, domain expertise, thoroughness of documentation, and the tools that were used). 
 
 8) Would you like to see a new version of the LOD Cloud Diagram (http://lod-cloud.net)? Why or why not?
+
+## What is next?
+
+* [[Survey 2 2013 Jun 22]]
