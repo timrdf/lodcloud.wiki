@@ -18,8 +18,7 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 * [how-o-is-lod](https://github.com/timrdf/lodcloud/tree/master/data/source/us/how-o-is-lod/version/faqt-brick) gathers the VoID metadata for the 337 lodcloud datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
 * [lod-tag](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lod-tag/version/faqt-brick) gathers the VoID metadata for the 902 lod tag datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
 
-The two datasets above lost contact information that is available in the original CKAN entries, so we had to create more direct datasets.
-
+The two datasets above lost contact information that is available in the original CKAN entries, so we had to create a specific dataset ([source/datahub-io/lod-tag-and-lodcloud-group-contacts](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts)) to access the contact information directly.
 
 Five spreadsheets were used to organize the survey data:
 
