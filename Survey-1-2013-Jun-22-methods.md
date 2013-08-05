@@ -27,6 +27,7 @@ The two datasets above do not preserve the contact information that is available
 * source/tagged-lod/not-contactable/is-in-lodcloud
 * source/tagged-lod/not-contactable/not-in-lodcloud
 
+Because the emails were generated on the server, but we want to store them on our laptop, the local retrieval script [retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/2013-Jul-03/retrieve.sh) creates a version of the dataset from the temporary dump file that is created on the server. This needed to be done to bypass our traditional provenance- and archive-intensive publishing procedure and version controlling through GitHub, since we needed to avoid publishing the contact information.
 
 Five spreadsheets were used to organize the survey data:
 
