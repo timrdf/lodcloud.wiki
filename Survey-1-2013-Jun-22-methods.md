@@ -20,6 +20,12 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 
 The two datasets above lost contact information that is available in the original CKAN entries, so we had to create more direct datasets.
 
-[datahub.io lod tag contacts](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdGdIN3JMQzNScUQwZE5waU1aWDVEYWc#gid=0)
 
-The email responses are archived on an unpublished branch (`sending-survey-1`) of the prizms repository at `data/source/us/survey-1-responses/version/2012-Jul-03/source/lodcloud-survey-1.mbox` and `data/source/us/survey-1-responses/version/2012-Jul-03/source/lodcloud-survey-1/`.
+Five spreadsheets were used to organize the survey data:
+
+* (not public) [datahub.io lod tag contacts](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdGdIN3JMQzNScUQwZE5waU1aWDVEYWc#gid=0) is a hand made list of email addresses contacts for each dataset.
+* (public) [datahub.io lod and lodcloud survey 1 questions](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdHVmSHFKSEt5ZXBObDItdGFjVGs2OEE#gid=0) contains the question text sent to the LOD publisher via email.
+* The email responses are archived on an unpublished branch (`sending-survey-1`) of the prizms repository at `data/source/us/survey-1-responses/version/2012-Jul-03/source/lodcloud-survey-1.mbox` and `data/source/us/survey-1-responses/version/2012-Jul-03/source/lodcloud-survey-1/`.
+* (not public) [datahub.io lod and lodcloud survey 1 results](https://docs.google.com/spreadsheet/lv?key=0ArTeDpS4-nUDdDVMTE1hd2RZaVVBTTcwR1RMNVFkdGc&type=view&gid=0&f=true&sortcolid=-1&sortasc=true&rowsperpage=500) contains quotes from the email responses, with annotations to guide their parsing into Linked Data.
+* (public) [datahub.io lod tools](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdGdCYUh0SzZZMGMwTDZWeW1rZkdyLUE#gid=0) describes the tools mentioned in the survey (homepage, author, etc.).
+* (not public) [datahub.io lod and lodcloud survey forward responses]()
