@@ -18,7 +18,7 @@ The Prizms node at http://datafaqstest.tw.rpi.edu has two [FAqT Brick](https://g
 * [how-o-is-lod](https://github.com/timrdf/lodcloud/tree/master/data/source/us/how-o-is-lod/version/faqt-brick) gathers the VoID metadata for the 337 lodcloud datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
 * [lod-tag](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lod-tag/version/faqt-brick) gathers the VoID metadata for the 902 lod tag datasets, and describes the named graphs in any SPARQL endpoint that is mentioned.
 
-The two datasets above do not preserve the contact information that is available in the original CKAN entries (due to unicode issues with RDF libraries), so we had to create a specific dataset ([source/datahub-io/lod-tag-and-lodcloud-group-contacts](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts)) to access the contact information directly.
+The two datasets above do not preserve the contact information that is available in the original datahub.io entries (due to unicode issues with RDF libraries), so we had to create a specific dataset ([source/datahub-io/lod-tag-and-lodcloud-group-contacts](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts)) to access the contact information directly. Running the global retrieval script [version/retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/retrieve.sh) will recreate the survey emails using contact information directly from datahub.io.
 
 Five spreadsheets were used to organize the survey data:
 
