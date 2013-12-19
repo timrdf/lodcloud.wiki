@@ -3,3 +3,4 @@
 * data.nsw.gov.au (CKAN), and 
 * data.vic.gov.au (bespoke)
 * http://researchdata.ands.org.au/
+* The European project Open Data Support (see https://joinup.ec.europa.eu/community/ods/description)  conducts a harvesting and harmonisation of the meta data accross all (national) European Data Portals. In the http://data.opendatasupport.eu/ sparql endpoint you find the original data from the portals and their harmonised counterpart. 
