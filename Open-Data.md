@@ -6,6 +6,7 @@
 * The European project Open Data Support (see https://joinup.ec.europa.eu/community/ods/description)  conducts a harvesting and harmonisation of the meta data accross all (national) European Data Portals. In the http://data.opendatasupport.eu/ sparql endpoint you find the original data from the portals and their harmonised counterpart. 
 * http://data.linkededucation.org/linkedup/catalog/ and http://data.linkededucation.org/
 * http://oaspa.org/principles-of-transparency-and-best-practice-in-scholarly-publishing/
+* http://blogs.lse.ac.uk/impactofsocialsciences/2014/01/07/data-citation-and-sharing-whats-in-it-for-me/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
