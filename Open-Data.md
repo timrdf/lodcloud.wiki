@@ -8,6 +8,7 @@
 * http://oaspa.org/principles-of-transparency-and-best-practice-in-scholarly-publishing/
 * http://blogs.lse.ac.uk/impactofsocialsciences/2014/01/07/data-citation-and-sharing-whats-in-it-for-me/
 * http://www.darpa.mil/OpenCatalog/index.html ([announcement](http://www.homelandsecuritynewswire.com/dr20140205-darpa-makes-agencysponsored-software-publications-available-to-r-d-community))
+* https://nycopendata.socrata.com/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
