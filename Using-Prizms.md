@@ -23,3 +23,5 @@ Based on [Installing Prizms](https://github.com/timrdf/prizms/wiki/Installing%20
 ```
 opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user lodcloud --repos git@github.com:timrdf/lodcloud.git --upstream-ckan --our-base-uri http://purl.org/twc/lodcloud  --our-source-id tw-rpi-edu --our-datahub-id the-living-lod-cloud
 ```
+
+
