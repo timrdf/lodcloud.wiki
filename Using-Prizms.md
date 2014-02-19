@@ -1,0 +1,1 @@
+[Installing Prizms](https://github.com/timrdf/prizms/wiki/Installing%20Prizms)
