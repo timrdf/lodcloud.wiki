@@ -16,3 +16,10 @@ sudo apt-get update; sudo apt-get install curl
 cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")
 ```
 
+### Review, Understand, and Set the Eight Configuration Parameters
+
+Based on [Installing Prizms](https://github.com/timrdf/prizms/wiki/Installing%20Prizms)
+
+```
+opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user lodcloud --repos git@github.com:timrdf/lodcloud.git --upstream-ckan --our-base-uri http://purl.org/twc/lodcloud  --our-source-id tw-rpi-edu --our-datahub-id the-living-lod-cloud
+```
