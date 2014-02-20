@@ -1,7 +1,7 @@
 ### What is first
 
 * http://lists.w3.org/Archives/Public/public-lod/2013May/0154.html announces the http://lod.openlinksw.com/.
-* I sent [questions about the LOD Cache methodology](http://sourceforge.net/mailarchive/message.php?msg_id=32004953) to the Virtuoso mailing list on 20 Feb 2014.
+* I sent [questions about the LOD Cache methodology](http://sourceforge.net/mailarchive/message.php?msg_id=32004953) to the Virtuoso mailing list on 20 Feb 2014, and got [this response](http://sourceforge.net/mailarchive/message.php?msg_id=32005015).
 
 ### What we will cover
 
