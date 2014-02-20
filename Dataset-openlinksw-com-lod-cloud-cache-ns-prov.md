@@ -41,6 +41,8 @@ Although we could use the summary modeling of [SPO Balance](https://github.com/t
 ```
 <http://purl.org/twc/lodcloud/source/openlinksw-com/dataset/lod-cloud-cache-ns-prov/version/2014-Feb-20>
    a void:Dataset;
+   prov:specializationOf <http://datahub.io/dataset/openlink-lod-cache>;
+   dcterms:created "2014-02-20T17:27:45+00:00"^^xsd:dateTime;
    void:classPartition [
         void:class <http://www.w3.org/ns/prov#Activity>;
         void:entities 214;
