@@ -40,15 +40,16 @@ We want to model it something like the following. Although we could use the summ
 <http://purl.org/twc/lodcloud/source/openlinksw-com/dataset/lod-cloud-cache-ns-prov/version/2014-Feb-20>
    a void:Dataset;
    prov:specializationOf <http://datahub.io/dataset/openlink-lod-cache>;
-   dcterms:created "2014-02-20T17:27:45+00:00"^^xsd:dateTime;
    void:classPartition [
         void:class <http://www.w3.org/ns/prov#Activity>;
         void:entities 214;
-        prov:wasDerivedFrom <http://lod.openlinksw.com/sparql?query=select%20count%28%3fs%29%20where%20%7b%3fs%20a%20%3chttp%3a%2f%2fwww.w3.org%2fns%2fprov%23Activity%3e%7d&output=csv>
+        dcterms:created "2014-02-20T17:27:45+00:00"^^xsd:dateTime;
+        prov:wasDerivedFrom <http://lod.openlinksw.com/sparql?query=select%20count%28%3fs%29%20where%20%7b%3fs%20a%20%3chttp%3a%2f%2fwww.w3.org%2fns%2fprov%23Activity%3e%7d&output=csv>;
    ];
    void:propertyPartition [ 
         void:property <http://www.w3.org/ns/prov#wasDerivedFrom>;
         void:distinctSubjects 24975410;
+        dcterms:created "2014-02-20T17:27:45+00:00"^^xsd:dateTime;
         prov:wasDerivedFrom <http://lod.openlinksw.com/sparql?query=select%20count%28distinct%20%3fs%29%20where%20%7b%3fs%20%3chttp%3a%2f%2fwww.w3.org%2fns%2fprov%23wasDerivedFrom%3e%20%5b%5d%7d&output=csv>;
    ];
 .
