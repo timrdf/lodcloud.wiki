@@ -1,6 +1,10 @@
-http://lists.w3.org/Archives/Public/public-lod/2013May/0154.html announces the http://lod.openlinksw.com/.
+### What is first
 
-We set up a dataset [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) to look for occurrences of the PROV ontology.
+* http://lists.w3.org/Archives/Public/public-lod/2013May/0154.html announces the http://lod.openlinksw.com/.
+
+### What we will cover
+
+We set up a dataset [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) to look for occurrences of the PROV ontology. This page discusses the creation of our PROV ontology search dataset.
 
 ### Retrieval
 
