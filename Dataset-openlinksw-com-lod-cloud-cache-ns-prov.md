@@ -44,6 +44,7 @@ Although we could use the summary modeling of [SPO Balance](https://github.com/t
    void:classPartition [
         void:class <http://www.w3.org/ns/prov#Activity>;
         void:entities 214;
+        prov:wasDerivedFrom <http://lod.openlinksw.com/sparql?query=select%20count%28%3fs%29%20where%20%7b%3fs%20a%20%3chttp%3a%2f%2fwww.w3.org%2fns%2fprov%23Activity%3e%7d&output=csv>
    ];
    void:propertyPartition [ 
         void:property <http://www.w3.org/ns/prov#wasDerivedFrom>;
