@@ -49,6 +49,7 @@ Although we could use the summary modeling of [SPO Balance](https://github.com/t
    void:propertyPartition [ 
         void:property <http://www.w3.org/ns/prov#wasDerivedFrom>;
         void:distinctSubjects 24975410;
+        prov:wasDerivedFrom <http://lod.openlinksw.com/sparql?query=select%20count%28distinct%20%3fs%29%20where%20%7b%3fs%20%3chttp%3a%2f%2fwww.w3.org%2fns%2fprov%23wasDerivedFrom%3e%20%5b%5d%7d&output=csv>;
    ];
 .
 ```
