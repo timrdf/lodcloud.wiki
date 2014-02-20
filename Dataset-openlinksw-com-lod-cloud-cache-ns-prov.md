@@ -18,10 +18,11 @@ $cat source/class_Activity.rq.csv
 214
 
 $cat source/class_Activity.rq.csv.prov.ttl
+...
 <class_Activity.rq.csv>
    a prov:Entity;
    prov:wasQuotedFrom <http://lod.openlinksw.com/sparql?query=select%20count%28%3fs%29%20where%20%7b%3fs%20a%20%3chttp%3a%2f%2fwww.w3.org%2fns%2fprov%23Activity%3e%7d&output=csv>;
-.
+...
 ```
 
 ### Preparation
