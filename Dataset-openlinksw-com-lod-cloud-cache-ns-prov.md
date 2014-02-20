@@ -34,7 +34,9 @@ $ cat source/property_wasDerivedFrom.rq.csv
 
 ### Preparation
 
-Cached on 2014-Feb-20: [classes.csv](https://github.com/timrdf/lodcloud/blob/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov/version/2014-Feb-20/manual/classes.csv), [properties.csv](https://github.com/timrdf/lodcloud/blob/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov/version/2014-Feb-20/manual/properties.csv)
+Cached on 2014-Feb-20:
+* [classes.csv](https://github.com/timrdf/lodcloud/blob/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov/version/2014-Feb-20/manual/classes.csv), 
+* [properties.csv](https://github.com/timrdf/lodcloud/blob/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov/version/2014-Feb-20/manual/properties.csv)
 
 ### Conversion
 
