@@ -5,19 +5,19 @@
 Summary of what [version/retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov/version/retrieve.sh) leaves behind:
 
 ```
-$cat manual/prov.csv 
+$ cat manual/prov.csv 
 http://www.w3.org/ns/prov#Accept
 http://www.w3.org/ns/prov#Activity
 ...
 
-$cat manual/class_Activity.rq 
+$ cat manual/class_Activity.rq 
 select count(?s) where {?s a <http://www.w3.org/ns/prov#Activity>}
 
-$cat source/class_Activity.rq.csv
+$ cat source/class_Activity.rq.csv
 "callret-0"
 214
 
-$cat source/class_Activity.rq.csv.prov.ttl
+$ cat source/class_Activity.rq.csv.prov.ttl
 ...
 <class_Activity.rq.csv>
    a prov:Entity;
