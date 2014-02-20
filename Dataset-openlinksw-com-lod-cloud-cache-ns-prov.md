@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-We set up a dataset [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) to look for occurrences of the PROV ontology. This page discusses the creation of our PROV ontology search dataset.
+We set up a dataset [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) to look for occurrences of the PROV ontology in http://lod.openlinksw.com. This page discusses the creation of our PROV ontology search dataset.
 
 ### Retrieval
 
