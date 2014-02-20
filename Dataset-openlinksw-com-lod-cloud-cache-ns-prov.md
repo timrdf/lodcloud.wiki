@@ -23,6 +23,13 @@ $ cat source/class_Activity.rq.csv.prov.ttl
    a prov:Entity;
    prov:wasQuotedFrom <http://lod.openlinksw.com/sparql?query=select%20count%28%3fs%29%20where%20%7b%3fs%20a%20%3chttp%3a%2f%2fwww.w3.org%2fns%2fprov%23Activity%3e%7d&output=csv>;
 ...
+
+$ cat manual/property_wasDerivedFrom.rq 
+select count(distinct ?s) where {?s <http://www.w3.org/ns/prov#wasDerivedFrom> []}
+
+$ cat source/property_wasDerivedFrom.rq.csv
+"callret-0"
+24975410
 ```
 
 ### Preparation
