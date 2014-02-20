@@ -8,6 +8,7 @@ Summary of what [version/retrieve.sh](https://github.com/timrdf/lodcloud/blob/ma
 $cat manual/prov.csv 
 http://www.w3.org/ns/prov#Accept
 http://www.w3.org/ns/prov#Activity
+...
 
 $cat manual/class_Activity.rq 
 select count(?s) where {?s a <http://www.w3.org/ns/prov#Activity>}
