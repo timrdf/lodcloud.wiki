@@ -1,4 +1,6 @@
-[source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov)
+http://lists.w3.org/Archives/Public/public-lod/2013May/0154.html announces the http://lod.openlinksw.com/.
+
+We set up a dataset [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) to look for occurrences of the PROV ontology.
 
 ### Retrieval
 
