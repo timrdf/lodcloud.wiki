@@ -35,3 +35,19 @@ $ cat source/property_wasDerivedFrom.rq.csv
 ### Preparation
 
 ### Conversion
+
+Although we could use the summary modeling of [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance), we'll just fall in line with VoID:
+
+```
+<http://purl.org/twc/lodcloud/source/openlinksw-com/dataset/lod-cloud-cache-ns-prov/version/2014-Feb-20>
+   a void:Dataset;
+   void:classPartition [
+        void:class <http://www.w3.org/ns/prov#Activity>;
+        void:entities 214;
+   ];
+   void:propertyPartition [ 
+        void:property <http://www.w3.org/ns/prov#wasDerivedFrom>;
+        void:distinctSubjects 24975410;
+   ];
+.
+```
