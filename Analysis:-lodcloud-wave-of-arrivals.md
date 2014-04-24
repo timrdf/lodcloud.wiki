@@ -10,3 +10,5 @@ services.lodcloud-wave-of-arrivals created/modified successfully!
 Then updated the query file: [/var/www/lodspeakr/components/services/lodcloud-wave-of-arrivals/queries/main.query](https://github.com/timrdf/lodcloud/blob/master/lodspeakr/components/services/lodcloud-wave-of-arrivals/queries/main.query)
 
 Then updated the HTML view template:  [/var/www/lodspeakr/components/services/lodcloud-wave-of-arrivals/html.template](https://github.com/timrdf/lodcloud/blob/master/lodspeakr/components/services/lodcloud-wave-of-arrivals/html.template)
+
+When no results show up, [debugging](https://github.com/alangrafu/lodspeakr/wiki/Debugging-components) comes in handy.
