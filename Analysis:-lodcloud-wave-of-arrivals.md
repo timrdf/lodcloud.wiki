@@ -1,4 +1,4 @@
-This page describes how http://lodcloud.tw.rpi.edu/lodcloud-wave-of-arrivals was implemented using LODSPeaKr.
+This page describes how http://lodcloud.tw.rpi.edu/lodcloud-wave-of-arrivals was implemented using [LODSPeaKr](https://github.com/alangrafu/lodspeakr/wiki).
 
 Based on [How to set up a service](https://github.com/alangrafu/lodspeakr/wiki/Example%3A-How-to-set-up-a-service), we created a stub service:
 
