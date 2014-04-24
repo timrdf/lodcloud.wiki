@@ -11,4 +11,6 @@ Then updated the query file [/var/www/lodspeakr/components/services/lodcloud-wav
 
 When no results show up, [debugging](https://github.com/alangrafu/lodspeakr/wiki/Debugging-components) comes in handy.
 
+Print JSON, with [skipping the last comma](https://github.com/alangrafu/lodspeakr/wiki/How-to-use-results#not-the-last-value).
+
 http://bost.ocks.org/mike/bar/ [d3](https://github.com/timrdf/vsr/wiki/d3)
