@@ -11,4 +11,4 @@ Then updated the query file [/var/www/lodspeakr/components/services/lodcloud-wav
 
 When no results show up, [debugging](https://github.com/alangrafu/lodspeakr/wiki/Debugging-components) comes in handy.
 
-http://bost.ocks.org/mike/bar/
+http://bost.ocks.org/mike/bar/ [d3](https://github.com/timrdf/vsr/wiki/d3)
