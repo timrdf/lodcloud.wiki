@@ -13,4 +13,7 @@ When no results show up, [debugging](https://github.com/alangrafu/lodspeakr/wiki
 
 Print JSON, with [skipping the last comma](https://github.com/alangrafu/lodspeakr/wiki/How-to-use-results#not-the-last-value).
 
+http://stackoverflow.com/questions/217957/how-to-print-debug-messages-in-the-google-chrome-javascript-console
+
+
 http://bost.ocks.org/mike/bar/ [d3](https://github.com/timrdf/vsr/wiki/d3)
