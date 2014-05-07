@@ -11,6 +11,7 @@
 * https://nycopendata.socrata.com/
 * http://www.govtech.com/data/Palo-Alto-Proclaims-Open-Data-as-Default-for-City.html
 * http://datadryad.org/
+* Some folks might be interested in following the  openFDA is a project with the Food and Drug Administration—a project to build modern APIs for easier developer and researcher access to public FDA datasets around adverse events, structured product information, and recalls: http://open.fda.gov/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
