@@ -15,6 +15,7 @@
 * EBSCO, one of the biggest providers of a boatload of content of many types to libraries, has just decided to make its metadata freely available to discovery services without requiring use of their API: http://www.thedigitalshift.com/2014/05/metadata/ebsco-opens-metadata-third-party-discovery-services/ This involves "all metadata for 129 of its full-text databases, more than 550,000 ebooks and more than 70 historical digital archives." They are doing this in alignment with NISO's "Open Discovery Initiative" (ODI): http://www.niso.org/workrooms/odi/
 * http://datacatalogs.org/ aims to be the most comprehensive list of open data catalogs in the world. It is curated by a group of leading open data experts from around the world - including representatives from local, regional and national governments, international organisations such as the World Bank, and numerous NGOs.
 * http://www.oclc.org.libproxy.rpi.edu/data.en.html
+* http://okfnscot.github.io/open-data-scotland/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
