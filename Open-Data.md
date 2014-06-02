@@ -16,6 +16,7 @@
 * http://datacatalogs.org/ aims to be the most comprehensive list of open data catalogs in the world. It is curated by a group of leading open data experts from around the world - including representatives from local, regional and national governments, international organisations such as the World Bank, and numerous NGOs.
 * http://www.oclc.org.libproxy.rpi.edu/data.en.html
 * http://okfnscot.github.io/open-data-scotland/
+* http://blog.opencorporates.com/2014/02/27/new-api-version-released-corporate-networks-accounts-and-more/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
