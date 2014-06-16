@@ -17,6 +17,7 @@
 * http://www.oclc.org.libproxy.rpi.edu/data.en.html
 * http://okfnscot.github.io/open-data-scotland/
 * http://blog.opencorporates.com/2014/02/27/new-api-version-released-corporate-networks-accounts-and-more/
+* http://socialhealthinsights.com/2014/06/openfda-api-launch-success/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
