@@ -1,0 +1,1 @@
+The source could have been [lodcloud](https://github.com/timrdf/lodcloud/tree/master/data/source/lodcloud), but most of the dataset listings come from datahub.io and most datasets don't provide good metadata about themselves. So, we'll use [source datahub-io and dataset lodcloud-group](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lodcloud-group/version).
