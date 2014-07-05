@@ -74,3 +74,33 @@ where {
    }
 }
 ```
+
+Show the datasets, how big they are, and how much they overlap with another. Order by overlap, so that those without the overlap appear at the bottom.
+
+```
+prefix void:     <http://rdfs.org/ns/void#>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+prefix tag:      <http://www.holygoat.co.uk/owl/redwood/0.1/tags/>
+
+select ?dataset ?triples ?overlap ?target
+where {
+   graph <http://purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-04> {
+      ?dataset                    # <http://thedatahub.org/dataset/DBpedia>
+         a datafaqs:CKANDataset
+      .
+      optional{ ?dataset tag:taggedWithTag ?tag }
+      optional{ ?dataset void:triples      ?triples }
+
+      optional {
+         ?dataset void:subset ?linkset .
+         ?linkset                 # <http://instances.tw.rpi.edu/id/linkset/DBpedia/e977476546bf11f68176d67246280e63>
+            void:target  ?target; # <http://thedatahub.org/dataset/aemet>
+            void:triples ?overlap # 82
+         .
+         ?target a datafaqs:CKANDataset .
+         filter(?dataset != ?target)
+      }
+   }
+}
+order by desc(?overlap) desc(?triples) 
+```
