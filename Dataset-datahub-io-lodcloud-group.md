@@ -136,3 +136,5 @@ perl -pi -e 's|http://thedatahub.org|http://datahub.io|g' manual/sources.nt
 
 cr-publish.sh manual/sources.nt
 ```
+
+The hack above consolidates all of the domains, and all of the queries above return the same results. But the overlaps are still missing...
