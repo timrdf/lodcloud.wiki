@@ -139,4 +139,23 @@ cr-publish.sh manual/sources.nt
 
 The hack above consolidates all of the domains, and all of the queries above return the same results. But the overlaps are still missing...
 
-We need to walk the processing, since we know the further upstream source has the information. Reviewing [FAqT Brick](https://github.com/timrdf/DataFAQs/wiki/FAqT-Brick) and the directory convention diagram that it offers.
+We need to walk the processing, since we know the further upstream source has the information. Reviewing [FAqT Brick](https://github.com/timrdf/DataFAQs/wiki/FAqT-Brick) and the directory convention diagram that it offers, we can see what DataFAQs accumulated about http://datahub.io/dataset/dbpedia within the faqt brick `/home/lodcloud/prizms/lodcloud/data/source/datahub-io/lodcloud-group/version/faqt-brick` by looking at:
+
+```
+ls __PIVOT_epoch/2014-07-04/__PIVOT_dataset/thedatahub.org/dataset/dbpedia | less
+augmentation-1.rdf
+dataset.ttl
+get-augmentation-1.sh
+get-reference-0.sh
+get-reference-1.sh
+get-references-1.sh
+post.meta.ttl
+post.nt
+post.nt.rdf
+post.nt.sd_name
+post.nt.ttl
+reference-0.rdf
+reference-1.rdf
+references-1.ttl
+references.csv
+```
