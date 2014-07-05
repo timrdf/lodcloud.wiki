@@ -131,4 +131,6 @@ Ugh, let's hack it:
 lodcloud@lodcloud:~/prizms/lodcloud/data/source/datahub-io/lodcloud-group/version/2014-07-04$ rdf2nt.sh source/* > manual/sources.nt
 
 perl -pi -e 's|http://thedatahub.org|http://datahub.io|g' manual/sources.nt 
+
+cr-publish.sh manual/sources.nt
 ```
