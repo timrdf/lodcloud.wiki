@@ -138,3 +138,5 @@ cr-publish.sh manual/sources.nt
 ```
 
 The hack above consolidates all of the domains, and all of the queries above return the same results. But the overlaps are still missing...
+
+We need to walk the processing, since we know the further upstream source has the information. Reviewing [FAqT Brick](https://github.com/timrdf/DataFAQs/wiki/FAqT-Brick) and the directory convention diagram that it offers.
