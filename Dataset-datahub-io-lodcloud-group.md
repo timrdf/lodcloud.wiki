@@ -171,4 +171,4 @@ references.csv
         </dct:relation>
 ```
 
-`reference-1.rdf` from grabbing the VoID file [that they list](http://datahub.io/dataset/dbpedia/resource/3b1e8671-2a6c-4ff9-9bae-dfbe20cc47fe) `curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://dbpedia.org/void/Dataset`
+`reference-1.rdf` from grabbing the VoID file [that they list](http://datahub.io/dataset/dbpedia/resource/3b1e8671-2a6c-4ff9-9bae-dfbe20cc47fe) `curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://dbpedia.org/void/Dataset` does not mention '2000-us-census-rdf' (one of the datasets that it overlaps with).
