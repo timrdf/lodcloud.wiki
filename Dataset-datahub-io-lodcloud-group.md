@@ -137,6 +137,8 @@ perl -pi -e 's|http://thedatahub.org|http://datahub.io|g' manual/sources.nt
 cr-publish.sh manual/sources.nt
 ```
 
+#### Still missing the void:Linksets
+
 The hack above consolidates all of the domains, and all of the queries above return the same results. But the overlaps are still missing...
 
 We need to walk the processing, since we know the further upstream source has the information. Reviewing [FAqT Brick](https://github.com/timrdf/DataFAQs/wiki/FAqT-Brick) and the directory convention diagram that it offers, we can see what DataFAQs accumulated about http://datahub.io/dataset/dbpedia within the faqt brick `/home/lodcloud/prizms/lodcloud/data/source/datahub-io/lodcloud-group/version/faqt-brick` by looking at:
