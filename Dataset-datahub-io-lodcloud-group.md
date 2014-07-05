@@ -106,3 +106,21 @@ order by desc(?overlap) desc(?triples)
 ```
 
 Skimming down that list of those with no overlaps, the first few do not actually claim overlaps. The first one that does is http://datahub.io/dataset/ub-mannheim-linked-data. http://thedatahub.org/dataset/taxonconcept does, too.
+
+A major source of the problem is probably that inconsistent domain names for datahub.
+
+```
+prefix void:     <http://rdfs.org/ns/void#>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+prefix tag:      <http://www.holygoat.co.uk/owl/redwood/0.1/tags/>
+
+select ?n
+where {
+   graph <http://purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-04> {
+     {?n ?p []} union 
+     {[] ?p ?n}
+     filter(regex(str(?n),'ub-mannheim-linked-data'))
+   }
+}
+order by ?n
+```
