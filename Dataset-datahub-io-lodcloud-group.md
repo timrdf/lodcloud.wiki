@@ -5,7 +5,7 @@ Against http://lodcloud.tw.rpi.edu/sparql
 http://datahub.io/group/lodcloud says 283 or 214 datasets, depending on if you look to the left or in the middle...
 
 
-294 typed as datafaqs:CKANDataset, 240 typed as void:Dataset
+294 typed as datafaqs:CKANDataset, [240](http://lodcloud.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+void%3A+++++%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23%3E%0D%0Aprefix+datafaqs%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fdatafaqs%23%3E%0D%0Aprefix+tag%3A++++++%3Chttp%3A%2F%2Fwww.holygoat.co.uk%2Fowl%2Fredwood%2F0.1%2Ftags%2F%3E%0D%0A%0D%0Aselect+count%28distinct+%3Fdataset%29%0D%0Awhere+%7B%0D%0A+++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Flodcloud%2Fsource%2Fdatahub-io%2Fdataset%2Flodcloud-group%2Fversion%2F2014-07-04%3E+%7B%0D%0A++++++%3Fdataset++++++++++++++++++++%23+%3Chttp%3A%2F%2Fthedatahub.org%2Fdataset%2FDBpedia%3E%0D%0A+++++++++a+void%3ADataset%0D%0A+++%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) typed as void:Dataset
 
 ```
 prefix void:     <http://rdfs.org/ns/void#>
