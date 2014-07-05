@@ -5,3 +5,7 @@ We're adopting [data/faqs/lifted-ckan](https://github.com/timrdf/lodcloud/tree/m
 The Jul 04 epoch is loaded into [this named graph](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-04).
 
 We recovered [lodcloud-diagram.rq](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/src/lodcloud-diagram.rq) from the 2013-Apr-15 effort.
+
+We should tie to http://datahub.io/dataset/the-living-lod-cloud
+
+Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) in [data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh).
