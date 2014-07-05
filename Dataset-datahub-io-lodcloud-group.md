@@ -107,7 +107,7 @@ order by desc(?overlap) desc(?triples)
 
 Skimming down that list of those with no overlaps, the first few do not actually claim overlaps. The first one that does is http://datahub.io/dataset/ub-mannheim-linked-data. http://thedatahub.org/dataset/taxonconcept does, too.
 
-A major source of the problem is probably that inconsistent domain names for datahub (http://datahub.io vs. http://thedatahub.org).
+A major source of the problem is probably that the domains names for datahub are inconsistent (http://datahub.io vs. http://thedatahub.org).
 
 ```
 prefix void:     <http://rdfs.org/ns/void#>
