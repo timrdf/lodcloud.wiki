@@ -174,3 +174,11 @@ references.csv
 `reference-1.rdf` from grabbing the VoID file [that they list](http://datahub.io/dataset/dbpedia/resource/3b1e8671-2a6c-4ff9-9bae-dfbe20cc47fe) `curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://dbpedia.org/void/Dataset` does not mention '2000-us-census-rdf' (one of the datasets that it overlaps with).
 
 `references-1.ttl` from the SADI service `curl -s -H 'Content-Type: text/turtle' -d @dataset.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void` isn't returning the VoID Linksets as it should...
+
+```
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://thedatahub.org/dataset/dbpedia> a datafaqs:WithReferences;
+    rdfs:seeAlso <http://dbpedia.org/void/Dataset> .
+```
