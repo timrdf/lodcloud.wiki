@@ -159,3 +159,14 @@ reference-1.rdf
 references-1.ttl
 references.csv
 ```
+
+`reference-0.rdf` from `curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://thedatahub.org/dataset/dbpedia` returns the un-interpreted tag, not the VoID:
+
+```
+        <dct:relation>
+          <rdf:Description>
+            <rdfs:label>links:2000-us-census-rdf</rdfs:label>
+            <rdf:value>12529</rdf:value>
+          </rdf:Description>
+        </dct:relation>
+```
