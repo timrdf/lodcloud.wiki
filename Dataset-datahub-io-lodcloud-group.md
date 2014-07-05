@@ -104,3 +104,5 @@ where {
 }
 order by desc(?overlap) desc(?triples) 
 ```
+
+Skimming down that list of those with no overlaps, the first few do not actually claim overlaps. The first one that does is http://datahub.io/dataset/ub-mannheim-linked-data
