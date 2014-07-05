@@ -1,3 +1,5 @@
+(supporting [[Survey 3 2014 Jul 04]])
+
 Against http://lodcloud.tw.rpi.edu/sparql
 
 http://datahub.io/group/lodcloud says 283 or 214 datasets, depending on if you look to the left or in the middle...
