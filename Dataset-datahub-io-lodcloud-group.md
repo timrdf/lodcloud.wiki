@@ -3,7 +3,7 @@
 Against http://lodcloud.tw.rpi.edu/sparql
 
 
-#### version/2014-07-04
+### version/2014-07-04
 
 http://datahub.io/group/lodcloud says 283 or 214 datasets, depending on if you look to the left or in the middle...
 
@@ -190,7 +190,7 @@ references.csv
     rdfs:seeAlso <http://dbpedia.org/void/Dataset> .
 ```
 
-#### version/2014-07-06
+### version/2014-07-06
 
 After updating some of the FAqT services, epoch 2014-07-06 now has the VoID Linkset from __PIVOT_epoch/2014-07-06/__PIVOT_dataset/datahub.io/dataset/dbpedia/augmentation-1.rdf / `curl -s -H 'Content-Type: application/rdf+xml' -d @post.nt.rdf http://lodcloud.tw.rpi.edu/sadi-services/lift-ckan`
 
