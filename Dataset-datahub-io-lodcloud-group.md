@@ -177,7 +177,7 @@ references.csv
 
 `reference-1.rdf` from grabbing the VoID file [that they list](http://datahub.io/dataset/dbpedia/resource/3b1e8671-2a6c-4ff9-9bae-dfbe20cc47fe) `curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://dbpedia.org/void/Dataset` does not mention '2000-us-census-rdf' (one of the datasets that it overlaps with).
 
-`references-1.ttl` from the SADI service `curl -s -H 'Content-Type: text/turtle' -d @dataset.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void` isn't returning the VoID Linksets as it should...
+`references-1.ttl` from the SADI service `curl -s -H 'Content-Type: text/turtle' -d @dataset.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void` is pointing us to the their VoID datafile (which we just looked at).
 
 ```
 @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
@@ -185,4 +185,19 @@ references.csv
 
 <http://thedatahub.org/dataset/dbpedia> a datafaqs:WithReferences;
     rdfs:seeAlso <http://dbpedia.org/void/Dataset> .
+```
+
+After updating some of the FAqT services, epoch 2014-07-05 now has the VoID Linkset from __PIVOT_epoch/2014-07-06/__PIVOT_dataset/datahub.io/dataset/dbpedia/augmentation-1.rdf / `curl -s -H 'Content-Type: application/rdf+xml' -d @post.nt.rdf http://lodcloud.tw.rpi.edu/sadi-services/lift-ckan`
+
+```
+        <void:subset>^M
+          <void:Linkset rdf:about="http://instances.tw.rpi.edu/id/linkset/2000-us-census-rdf/62a36c3141e989e1327191d9ddf0ffc2">^M
+            <void:target rdf:resource="http://datahub.io/dataset/dbpedia"/>^M
+            <void:target>^M
+              <datafaqs:CKANDataset rdf:about="http://datahub.io/dataset/2000-us-census-rdf"/>^M
+            </void:target>^M
+            <void:triples rdf:datatype="http://www.w3.org/2001/XMLSchema#long"^M
+            >12529</void:triples>^M
+          </void:Linkset>^M
+        </void:subset>^M
 ```
