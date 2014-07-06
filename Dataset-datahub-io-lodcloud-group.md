@@ -190,14 +190,14 @@ references.csv
 After updating some of the FAqT services, epoch 2014-07-05 now has the VoID Linkset from __PIVOT_epoch/2014-07-06/__PIVOT_dataset/datahub.io/dataset/dbpedia/augmentation-1.rdf / `curl -s -H 'Content-Type: application/rdf+xml' -d @post.nt.rdf http://lodcloud.tw.rpi.edu/sadi-services/lift-ckan`
 
 ```
-        <void:subset>^M
-          <void:Linkset rdf:about="http://instances.tw.rpi.edu/id/linkset/2000-us-census-rdf/62a36c3141e989e1327191d9ddf0ffc2">^M
-            <void:target rdf:resource="http://datahub.io/dataset/dbpedia"/>^M
-            <void:target>^M
-              <datafaqs:CKANDataset rdf:about="http://datahub.io/dataset/2000-us-census-rdf"/>^M
-            </void:target>^M
-            <void:triples rdf:datatype="http://www.w3.org/2001/XMLSchema#long"^M
-            >12529</void:triples>^M
-          </void:Linkset>^M
-        </void:subset>^M
+        <void:subset>
+          <void:Linkset rdf:about="http://instances.tw.rpi.edu/id/linkset/2000-us-census-rdf/62a36c3141e989e1327191d9ddf0ffc2">
+            <void:target rdf:resource="http://datahub.io/dataset/dbpedia"/>
+            <void:target>
+              <datafaqs:CKANDataset rdf:about="http://datahub.io/dataset/2000-us-census-rdf"/>
+            </void:target>
+            <void:triples rdf:datatype="http://www.w3.org/2001/XMLSchema#long"
+            >12529</void:triples>
+          </void:Linkset>
+        </void:subset>
 ```
