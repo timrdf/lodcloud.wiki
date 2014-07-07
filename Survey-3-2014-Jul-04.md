@@ -1,3 +1,9 @@
+### What is first
+
+* [[Survey 0 2013 Apr 15]] did the same thing.
+
+### Let's get to it
+
 #### Gathering descriptions of the LOD Cloud Bubbles
 
 [[Dataset datahub io lodcloud group]]
