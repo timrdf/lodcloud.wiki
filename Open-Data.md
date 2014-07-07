@@ -19,6 +19,7 @@
 * http://blog.opencorporates.com/2014/02/27/new-api-version-released-corporate-networks-accounts-and-more/
 * http://socialhealthinsights.com/2014/06/openfda-api-launch-success/
 * http://data.opendataportal.at/dataset?organization=ibm-osterreich
+* https://www.wikidata.org/wiki/Wikidata:Status_updates/2014_07_05
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
