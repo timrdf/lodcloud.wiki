@@ -18,4 +18,4 @@ Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Sc
 
 ### Making the revision candlesticks
 
-We recovered [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq) from the "2013-Apr-15 effort".
+We recovered [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq) from the "2013-Apr-15 effort" to [here](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/dataset-entry-revisions/src/dataset-revisions.rq), so that it has it's own proper dataset.
