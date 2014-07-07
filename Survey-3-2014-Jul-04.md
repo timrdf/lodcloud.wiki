@@ -16,6 +16,6 @@ We should fill in the originally-intended tie to http://datahub.io/dataset/the-l
 
 Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) in [data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh).
 
-### Making the revision candlesticks
+#### Making the revision candlesticks
 
-We recovered [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq) from the "2013-Apr-15 effort" to [here](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/dataset-entry-revisions/src/dataset-revisions.rq), so that it has it's own proper dataset.
+We recovered [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq) from the "2013-Apr-15 effort" to [here](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/dataset-entry-revisions/src/dataset-revisions.rq), so that it has it's [own proper dataset](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/dataset-entry-revisions).
