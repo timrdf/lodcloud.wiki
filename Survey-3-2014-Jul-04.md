@@ -15,3 +15,7 @@ We recovered [lodcloud-diagram.rq](https://github.com/timrdf/lodcloud/blob/maste
 We should fill in the originally-intended tie to http://datahub.io/dataset/the-living-lod-cloud
 
 Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) in [data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh).
+
+### Making the revision candlesticks
+
+We recovered [dataset-revisions.rq](https://github.com/timrdf/lodcloud/blob/master/data/faqs/lifted-ckan/faqt-brick/dataset-revisions.rq) from the "2013-Apr-15 effort".
