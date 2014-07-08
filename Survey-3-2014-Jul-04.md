@@ -18,9 +18,7 @@ This page describes how we recreated [The Linking Open Data cloud diagram](http:
         * The 2013-06-04 [us/how-o-is-lod](https://github.com/timrdf/lodcloud/blob/master/data/source/us/how-o-is-lod/version/faqt-brick/epoch.ttl), run by `lodcloud@datafaqstest`, does the same analysis.
         * It could have also been [lodcloud](https://github.com/timrdf/lodcloud/tree/master/data/source/lodcloud) since really the data is coming from "everywhere" including ourselves, but most of the dataset listings come from datahub.io and most datasets don't provide good metadata about themselves (so, this time we chose [datahub-io](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io)).
     * Run and published as `lodcloud@lodcloud`
-    * A first epoch was run on [2014-07-04](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-06)
-    * Wiki page about the dataset at [[Dataset datahub io lodcloud group]].
-    * A second epoch was run on [2014-07-06](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-06) to fix some of the completeness issues described in the wiki page above.
+    * A first epoch was run on [2014-07-04](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-06), but after some inspection and issues documented on [the datasets's wiki page](Dataset datahub io lodcloud group), we ran a second epoch on [2014-07-06](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-06) to fix some of the completeness issues.
 
 * The ~900 [lod tag](http://datahub.io/dataset?tags=lod) is based out of [source/datahub-io/lod-tag/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag/version/faqt-brick)
     * The 2014-04-07 [us/lod-tag](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07) was run by `lodcloud@lodcloud`, but isn't in version control.
