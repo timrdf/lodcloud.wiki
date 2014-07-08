@@ -1,6 +1,6 @@
 ### What we will cover
 
-This page describes the methods to perform [[Survey 2 2013 Jun 22]].
+This page describes the methods to perform [[Survey 2 2013 Jun 22]] of 900 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
 
 ### Let's get to it
 
