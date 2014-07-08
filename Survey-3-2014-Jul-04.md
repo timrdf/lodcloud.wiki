@@ -22,7 +22,7 @@ This page describes how we recreated [The Linking Open Data cloud diagram](http:
 
 * The ~900 [lod tag](http://datahub.io/dataset?tags=lod) is based out of [source/datahub-io/lod-tag/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag/version/faqt-brick)
     * Previous runs of this kind of epoch
-        * The 2013-06-22 [us/lod-tag](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lod-tag/version/faqt-brick) was run by `lodcloud@datafaqstest`
+        * The [2013-06-22](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07) from [us/lod-tag](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lod-tag/version/faqt-brick) was run by `lodcloud@datafaqstest`
         * The 2014-04-07 [us/lod-tag](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07) was run by `lodcloud@lodcloud`, but isn't in version control.
     * Run and published by `lodcloud@lodcloud` into dataset, which is in named graph.
 
