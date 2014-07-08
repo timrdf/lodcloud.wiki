@@ -1,7 +1,7 @@
 ### What is first
 
 * [[Survey 0 2013 Apr 15]] did a faqt brick for just lodcloud group.
-* [[Survey 1 2013 Jun 22 methods]] ran DataFAQs epochs for 337 [lodcloud group datasets](http://datahub.io/group/lodcloud) and 902 [datasets tagged 'lod'](http://datahub.io/dataset?tags=lod).
+* [[Survey 1 2013 Jun 22 methods]] ran epochs for 337 [lodcloud group datasets](http://datahub.io/group/lodcloud) and 902 [datasets tagged 'lod'](http://datahub.io/dataset?tags=lod).
 
 ### Let's get to it
 
