@@ -6,7 +6,7 @@
 
 ### What we will cover
 
-This page describes how we recreated [The Linking Open Data cloud diagram](http://lod-cloud.net/) from scratch, for the those datasets already in [lodcloud group](http://datahub.io/group/lodcloud). We go further to visualize the full 900 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets and analyzing the edit history of the datahub.io entries for each of the datasets.
+This page describes how we recreated [The Linking Open Data cloud diagram](http://lod-cloud.net/) from scratch for the those datasets already in [lodcloud group](http://datahub.io/group/lodcloud). We go further to visualize the full 900 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets and analyzing the edit history of the datahub.io entries for each of the datasets.
 
 ### Let's get to it
 
