@@ -34,7 +34,7 @@ We should fill in the originally-intended tie to http://datahub.io/dataset/the-l
 
 Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) in [data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh).
 
-<img src="https://raw.githubusercontent.com/timrdf/lodcloud/master/data/source/us/the-living-lod-cloud/version/2014-Jul-08/manual/the-living-lod-cloud_2014-07-06.svg"/>
+<img src="https://raw.githubusercontent.com/timrdf/lodcloud/master/data/source/us/the-living-lod-cloud/version/2014-Jul-08/manual/the-living-lod-cloud_2014-07-06.png"/>
 
 #### Making the revision candlesticks
 
