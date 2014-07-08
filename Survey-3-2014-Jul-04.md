@@ -6,7 +6,7 @@
 
 #### Gathering descriptions of the LOD Cloud Bubbles
 
-* [data/source/datahub-io/lodcloud-group/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lodcloud-group/version/faqt-brick)
+* Evaluation of the ~300 [lodcloud group](http://datahub.io/group/lodcloud) is based out of [data/source/datahub-io/lodcloud-group/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lodcloud-group/version/faqt-brick)
     * The [conversion:source_identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Considerations-for-choosing-an-identifier-for-conversion:source_identifier) could have been [lodcloud](https://github.com/timrdf/lodcloud/tree/master/data/source/lodcloud), but most of the dataset listings come from datahub.io and most datasets don't provide good metadata about themselves.
     * This faqt-brick was adopted from [data/faqs/lifted-ckan](https://github.com/timrdf/lodcloud/tree/master/data/faqs/lifted-ckan/faqt-brick) and [situated](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation) ([with this commit](https://github.com/timrdf/lodcloud/commit/e91d4a89c86a7bc49d8fe67191581469268d332a))
     * Run and published as `lodcloud@lodcloud`
