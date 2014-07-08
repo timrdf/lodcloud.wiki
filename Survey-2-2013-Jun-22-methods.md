@@ -18,3 +18,5 @@ query=DESCRIBE+<http%3A%2F%2Flingweb.eva.mpg.de%2Fids%2Flanguage%2F61\u003E&form
 * Want to rerun [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) on the VoID Linkset graph.
 
 ### What is next
+
+* [[Survey 3 2014 Jul 04]]
