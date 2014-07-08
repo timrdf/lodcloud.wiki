@@ -6,7 +6,7 @@
 
 #### Gathering descriptions of the LOD Cloud Bubbles
 
-* The ~300 [lodcloud group](http://datahub.io/group/lodcloud) is based out of [data/source/datahub-io/lodcloud-group/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lodcloud-group/version/faqt-brick)
+* The ~300 [lodcloud group](http://datahub.io/group/lodcloud) is based out of [source/datahub-io/lodcloud-group/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lodcloud-group/version/faqt-brick)
     * The [conversion:source_identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Considerations-for-choosing-an-identifier-for-conversion:source_identifier) could have been [lodcloud](https://github.com/timrdf/lodcloud/tree/master/data/source/lodcloud), but most of the dataset listings come from datahub.io and most datasets don't provide good metadata about themselves.
         * This faqt-brick was adopted from [data/faqs/lifted-ckan](https://github.com/timrdf/lodcloud/tree/master/data/faqs/lifted-ckan/faqt-brick) and [situated](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation) ([with this commit](https://github.com/timrdf/lodcloud/commit/e91d4a89c86a7bc49d8fe67191581469268d332a))
         * [us/how-o-is-lod](https://github.com/timrdf/lodcloud/blob/master/data/source/us/how-o-is-lod/version/faqt-brick/epoch.ttl) was also a similar faqt-brick to analyze the lodcloud group.
@@ -15,7 +15,7 @@
     * Wiki page about the dataset at [[Dataset datahub io lodcloud group]].
     * A second epoch was run on [2014-07-06](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-06) to fix some of the completeness issues described in the wiki page above.
 
-* The ~900 [lod tag](http://datahub.io/dataset?tags=lod) is based out of [data/source/datahub-io/lod-tag/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag/version/faqt-brick)
+* The ~900 [lod tag](http://datahub.io/dataset?tags=lod) is based out of [source/datahub-io/lod-tag/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag/version/faqt-brick)
     * Run and published by `lodcloud@lodcloud` into dataset, which is in named graph.
 
 #### Making the Living LOD Cloud Diagram
