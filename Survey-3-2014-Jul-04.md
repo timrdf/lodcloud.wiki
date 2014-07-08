@@ -4,6 +4,10 @@
 * Jun 2013, [Survey 1](https://github.com/timrdf/lodcloud/wiki/Survey-1-2013-Jun-22-methods) ran epochs for 337 [lodcloud group](http://datahub.io/group/lodcloud) and 902 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
 * Jun 2013, [Survey 2](https://github.com/timrdf/lodcloud/wiki/Survey-2-2013-Jun-22-methods) ran an epoch for 900 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
 
+### What we will cover
+
+This page describes how we recreated [The Linking Open Data cloud diagram](http://lod-cloud.net/) from scratch, for the those datasets already in [lodcloud group](http://datahub.io/group/lodcloud). We go further to visualize the full 900 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets and analyzing the edit history of the datahub.io entries for each of the datasets.
+
 ### Let's get to it
 
 #### Gathering descriptions of the LOD Cloud Bubbles
