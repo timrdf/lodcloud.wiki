@@ -17,6 +17,7 @@
     * A second epoch was run on [2014-07-06](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-07-06) to fix some of the completeness issues described in the wiki page above.
 
 * The ~900 [lod tag](http://datahub.io/dataset?tags=lod) is based out of [source/datahub-io/lod-tag/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag/version/faqt-brick)
+    * The 2014-04-07 [us/lod-tag](http://lodcloud.tw.rpi.edu/graph/http/purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07) was run by lodcloud@lodcloud, but isn't in version control.
     * Run and published by `lodcloud@lodcloud` into dataset, which is in named graph.
 
 #### Making the Living LOD Cloud Diagram
