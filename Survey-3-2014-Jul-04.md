@@ -1,6 +1,6 @@
 ### What is first
 
-* Apr 2013, [Survey 0](Survey 0 2013 Apr 15) ran an epoch for 338 [lodcloud group](http://datahub.io/group/lodcloud) datasets.
+* Apr 2013, [Survey 0](https://github.com/timrdf/lodcloud/wiki/Survey-0-2013-Apr-15-methods) ran an epoch for 338 [lodcloud group](http://datahub.io/group/lodcloud) datasets.
 * Jun 2014, [Survey 1](2013 Jun 22 methods) ran epochs for 337 [lodcloud group](http://datahub.io/group/lodcloud) and 902 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
 
 ### Let's get to it
