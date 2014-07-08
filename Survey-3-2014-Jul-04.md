@@ -36,6 +36,12 @@ Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Sc
 
 <a href="https://github.com/timrdf/lodcloud/tree/master/data/source/us/the-living-lod-cloud/version/2014-Jul-08/manual"><img src="https://raw.githubusercontent.com/timrdf/lodcloud/master/data/source/us/the-living-lod-cloud/version/2014-Jul-08/manual/the-living-lod-cloud_2014-07-06.png"/></a>
 
+#### Filtering / coloring datasets by survey results
+
+We can gob on the RDF from [[Survey 1 2013 Jun 22 methods]] to change the view of the lodcloud diagram.
+
+WAITING on fix of the conversion.
+
 #### Making the revision candlesticks
 
 [datahub-io/dataset-entry-revisions](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/dataset-entry-revisions) caches two queries for the dataset entry revisions (e.g. [that of nomenclator-asturias](http://datahub.io/dataset/activity/nomenclator-asturias). One query for the ~300 lodcloud-group datasets, another for ~900 lod-tag datasets.
