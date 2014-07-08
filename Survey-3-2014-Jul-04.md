@@ -61,4 +61,4 @@ TODO:
 
 #### A radial view of all 900 datasets
 
-An alternative to [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) is to plot them datasets into a radial, where the angle is a function of the void:uriSpace (inspired from our [BTC analysis](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)) and the radius is proportional to the inverse of the dataset entry creation date.
+An alternative to [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) is to plot the datasets into a radial, where the angle is a function of the void:uriSpace (inspired from our [BTC analysis](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)) and the radius is proportional to the inverse of the dataset entry creation date.
