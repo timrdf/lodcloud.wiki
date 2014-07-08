@@ -40,7 +40,10 @@ Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Sc
 
 We can gob on the RDF from [[Survey 1 2013 Jun 22 methods]] to change the view of the lodcloud diagram.
 
-WAITING on fix of the conversion.
+TODO:
+* fix of the conversion to include those about datasets in the 2011 lodcloud diagram.
+* CONSTRUCT from the survey dataset, UNION into the-living-lodcloud that goes into VSR.
+* modify [linksets.vsr](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl) to blacklist/color according to the new characteristics (responded, new diagram yes/no, etc).
 
 #### Making the revision candlesticks
 
