@@ -1,7 +1,7 @@
 ### What is first
 
-* [Survey 0](Survey 0 2013 Apr 15) ran an epoch for 338 [lodcloud group](http://datahub.io/group/lodcloud) datasets on 2013 Apr 15.
-* [Survey 1](2013 Jun 22 methods) ran epochs for 337 [lodcloud group](http://datahub.io/group/lodcloud) and 902 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets on Jun 4th and 22nd, 2014.
+* Apr 2013, [Survey 0](Survey 0 2013 Apr 15) ran an epoch for 338 [lodcloud group](http://datahub.io/group/lodcloud) datasets.
+* Jun 2014, [Survey 1](2013 Jun 22 methods) ran epochs for 337 [lodcloud group](http://datahub.io/group/lodcloud) and 902 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
 
 ### Let's get to it
 
