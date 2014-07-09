@@ -28,13 +28,14 @@ This page describes how we recreated [The Linking Open Data cloud diagram](http:
 
 #### Making the Living LOD Cloud Diagram
 
-We recovered [lodcloud-diagram.rq](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/src/lodcloud-diagram.rq) from the "2013-Apr-15 effort".
-
-We should fill in the originally-intended tie to http://datahub.io/dataset/the-living-lod-cloud
-
 Used [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) in [data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/version/2014-Jul-05/retrieve.sh).
 
 <a href="https://github.com/timrdf/lodcloud/tree/master/data/source/us/the-living-lod-cloud/version/2014-Jul-08/manual"><img src="https://raw.githubusercontent.com/timrdf/lodcloud/master/data/source/us/the-living-lod-cloud/version/2014-Jul-08/manual/the-living-lod-cloud_2014-07-06.png"/></a>
+
+We recovered [lodcloud-diagram.rq](https://github.com/timrdf/lodcloud/blob/master/data/source/us/the-living-lod-cloud/src/lodcloud-diagram.rq) from the "2013-Apr-15 effort".
+
+TODO:
+* We should fill in the originally-intended tie to http://datahub.io/dataset/the-living-lod-cloud
 
 #### Filtering / coloring datasets by survey results
 
