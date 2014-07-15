@@ -4,7 +4,7 @@
 
 ### Let's get to it
 
-This page describes how we implemented a survey of ~900 LOD dataset authors.
+This page describes how we implemented a survey of authors for ~900 LOD datasets.
 
 #### Arrangement
 
