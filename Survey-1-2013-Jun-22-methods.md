@@ -26,12 +26,12 @@ The (not public) spreadsheet [datahub.io lod tag contacts](https://docs.google.c
 
 The emails are organized in the `source/` directory according to whether or not the dataset had contact information:
 
-* source/tagged-lod/is-contactable-by-recovery/is-in-lodcloud
-* source/tagged-lod/is-contactable-by-recovery/not-in-lodcloud
-* source/tagged-lod/is-contactable/is-in-lodcloud
-* source/tagged-lod/is-contactable/not-in-lodcloud
-* source/tagged-lod/not-contactable/is-in-lodcloud
-* source/tagged-lod/not-contactable/not-in-lodcloud
+* `source/tagged-lod/is-contactable-by-recovery/is-in-lodcloud`
+* `source/tagged-lod/is-contactable-by-recovery/not-in-lodcloud`
+* `source/tagged-lod/is-contactable/is-in-lodcloud`
+* `source/tagged-lod/is-contactable/not-in-lodcloud`
+* `source/tagged-lod/not-contactable/is-in-lodcloud`
+* `source/tagged-lod/not-contactable/not-in-lodcloud`
 
 Because the emails were generated on the server, but we want to store them on our laptop, the local retrieval script [retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/2013-Jul-03/retrieve.sh) creates a version of the dataset from the temporary dump file that is created on the server. This needed to be done to bypass our traditional provenance- and archive-intensive publishing procedure and version controlling through GitHub, since we needed to avoid publishing the contact information. The [counts.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/counts.sh) script, when run from the conversion cockpit, counts the number of surveys in each partition.
 
