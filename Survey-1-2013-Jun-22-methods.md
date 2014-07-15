@@ -55,6 +55,10 @@ The survey emails in `manual/todo/` were copied from `source/`, then sent manual
 
 See the description below about the `sending-survey-1` branch of [data/source/us/survey-1-responses/version/2012-Jul-03](https://github.com/timrdf/lodcloud/tree/master/data/source/us/survey-1-responses).
 
+##### Quoting and coding the email responses ("us/survey-1-results")
+
+See the description below about the partially-public dataset [data/source/us/survey-1-results](https://github.com/timrdf/lodcloud/tree/master/data/source/us/survey-1-results).
+
 `data/source/us/survey-1-results/version/2013-Jul-07/doc/publishing-permission.graffle` illustrates the publication permission workflow.
 
 * (public) [datahub.io lod and lodcloud survey 1 questions](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdHVmSHFKSEt5ZXBObDItdGFjVGs2OEE#gid=0) contains the question text sent to the LOD publisher via email.
