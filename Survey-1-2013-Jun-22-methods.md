@@ -51,7 +51,7 @@ bash-3.2$ ../counts.sh
 
 The survey emails in `manual/todo/` were copied from `source/`, then sent manually via email, and then placed into `manual/done/` directory. These files are available on the unpublished `sending-survey-1` branch on our local laptop. It took about two hours for one person to email the 758 surveys.
 
-##### Archiving the email responses ("us/survey-1-responses")
+##### Archiving the raw email responses ("us/survey-1-responses")
 
 See the description below about the `sending-survey-1` branch of [data/source/us/survey-1-responses/version/2012-Jul-03](https://github.com/timrdf/lodcloud/tree/master/data/source/us/survey-1-responses).
 
