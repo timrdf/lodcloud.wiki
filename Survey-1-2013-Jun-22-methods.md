@@ -35,7 +35,7 @@ The emails are organized in the `source/` directory according to whether or not 
 
 Because the emails were generated on the server, but we want to store them on our laptop, the local retrieval script [retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/2013-Jul-03/retrieve.sh) creates a version of the dataset from the temporary dump file that is created on the server. This needed to be done to bypass our traditional provenance- and archive-intensive publishing procedure and version controlling through GitHub, since we needed to avoid publishing the contact information. The [counts.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/counts.sh) script, when run from the conversion cockpit, counts the number of surveys in each partition.
 
-The survey emails in `manual/todo/` were sent manually via email, and then placed into `manual/done/`. These files are available on the unpublished `sending-survey-1` branch. It took about two hours for one person to email the 758 surveys.
+The survey emails in `manual/todo/` were sent manually via email, and then placed into `manual/done/`. These files are available on the unpublished `sending-survey-1` branch on our local laptop. It took about two hours for one person to email the 758 surveys.
 
 `data/source/us/survey-1-results/version/2013-Jul-07/doc/publishing-permission.graffle` illustrates the publication permission workflow.
 
