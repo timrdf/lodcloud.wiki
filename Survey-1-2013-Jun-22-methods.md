@@ -68,3 +68,7 @@ See the description below about the partially-public dataset [data/source/us/sur
 * (not public - portions will be) [datahub.io lod and lodcloud survey 1 results](https://docs.google.com/spreadsheet/lv?key=0ArTeDpS4-nUDdDVMTE1hd2RZaVVBTTcwR1RMNVFkdGc&type=view&gid=0&f=true&sortcolid=-1&sortasc=true&rowsperpage=500) contains quotes from the email responses, with annotations to guide their parsing into Linked Data.
 * (public) [datahub.io lod tools](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdGdCYUh0SzZZMGMwTDZWeW1rZkdyLUE#gid=0) describes the tools mentioned in the survey (homepage, author, etc.).
 * (not public) __datahub.io lod and lodcloud survey forward responses__ contains a list of names and email addresses of the participants that wish to see the survey results when they are complete.
+
+### What is next
+
+* [[Dataset us survey 1 results]] outlines some queries against this survey results.
