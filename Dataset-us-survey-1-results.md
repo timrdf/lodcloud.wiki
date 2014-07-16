@@ -46,3 +46,30 @@ where {
 }
 order by ?question
 ```
+
+All respondents reported that ["lod" meant Linked Open Data](http://lodcloud.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+skos%3A++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E%0D%0Aprefix+prov%3A++++++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0Aprefix+dcterms%3A+++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0Aprefix+pml%3A+++++++%3Chttp%3A%2F%2Fprovenanceweb.org%2Fns%2Fpml%23%3E%0D%0Aprefix+questions%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Flodcloud%2Fsource%2Fus%2Fdataset%2Fsurvey-1-questions%2F%3E%0D%0A%0D%0Aselect+distinct+%3Flabel+%3Fdatahub+%3Fvalue%0D%0Awhere+%7B%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Flodcloud%2Fsource%2Fus%2Fdataset%2Fsurvey-1-results%2Fversion%2F2013-Jul-07%3E+%7B+%0D%0A++++%3Fspec+prov%3AspecializationOf+%3Fdatahub+.%0D%0A++++optional+%7B%0D%0A++++++%3Fanswer+a+pml%3AAnswer%3B%0D%0A++++++++prov%3AwasDerivedFrom+questions%3Alod_1_tag_Y_N%3B%0D%0A++++++++dcterms%3Asubject+%3Fspec%3B%0D%0A++++++++prov%3Avalue+%3Fvalue+.%0D%0A++++%7D%0D%0A++%7D%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Flodcloud%2Fsource%2Fus%2Fdataset%2Fsurvey-1-questions%2Fversion%2F2014-Feb-19%3E+%7B%0D%0A++++questions%3Alod_1_tag_Y_N+skos%3AaltLabel+%3Flabel%0D%0A++%7D%0D%0A%7D%0D%0Aorder+by+%3Fanswer&format=text%2Fhtml&timeout=0&debug=on):
+
+```
+prefix skos:      <http://www.w3.org/2004/02/skos/core#>
+prefix prov:      <http://www.w3.org/ns/prov#>
+prefix dcterms:   <http://purl.org/dc/terms/>
+prefix pml:       <http://provenanceweb.org/ns/pml#>
+prefix questions: <http://purl.org/twc/lodcloud/source/us/dataset/survey-1-questions/>
+
+select distinct ?label ?datahub ?value
+where {
+  graph <http://purl.org/twc/lodcloud/source/us/dataset/survey-1-results/version/2013-Jul-07> { 
+    ?spec prov:specializationOf ?datahub .
+    optional {
+      ?answer a pml:Answer;
+        prov:wasDerivedFrom questions:lod_1_tag_Y_N;
+        dcterms:subject ?spec;
+        prov:value ?value .
+    }
+  }
+  graph <http://purl.org/twc/lodcloud/source/us/dataset/survey-1-questions/version/2014-Feb-19> {
+    questions:lod_1_tag_Y_N skos:altLabel ?label
+  }
+}
+order by ?answer
+```
