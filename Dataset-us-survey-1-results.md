@@ -29,3 +29,20 @@ where {
 }
 order by ?datahub
 ```
+
+The [questions asked](http://lodcloud.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prov%3A++++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0Aprefix+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0Aprefix+pml%3A+++++%3Chttp%3A%2F%2Fprovenanceweb.org%2Fns%2Fpml%23%3E%0D%0A%0D%0Aselect+distinct+%3Fquestion%0D%0Awhere+%7B%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Flodcloud%2Fsource%2Fus%2Fdataset%2Fsurvey-1-results%2Fversion%2F2013-Jul-07%3E+%7B+%0D%0A++++%3Fanswer+a+pml%3AAnswer%3B%0D%0A++++++prov%3AwasDerivedFrom+%3Fquestion+.%0D%0A++%7D%0D%0A%7D%0D%0Aorder+by+%3Fquestion&format=text%2Fhtml&timeout=0&debug=on):
+
+```
+prefix prov:    <http://www.w3.org/ns/prov#>
+prefix dcterms: <http://purl.org/dc/terms/>
+prefix pml:     <http://provenanceweb.org/ns/pml#>
+
+select distinct ?question
+where {
+  graph <http://purl.org/twc/lodcloud/source/us/dataset/survey-1-results/version/2013-Jul-07> { 
+    ?answer a pml:Answer;
+      prov:wasDerivedFrom ?question .
+  }
+}
+order by ?question
+```
