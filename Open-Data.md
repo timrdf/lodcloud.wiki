@@ -20,6 +20,7 @@
 * http://socialhealthinsights.com/2014/06/openfda-api-launch-success/
 * http://data.opendataportal.at/dataset?organization=ibm-osterreich
 * https://www.wikidata.org/wiki/Wikidata:Status_updates/2014_07_05
+* Bristol University has launched a Research Data Repository using the CKAN data portal http://data.bris.ac.uk/data/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
