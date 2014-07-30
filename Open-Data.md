@@ -22,6 +22,7 @@
 * https://www.wikidata.org/wiki/Wikidata:Status_updates/2014_07_05
 * Bristol University has launched a Research Data Repository using the CKAN data portal http://data.bris.ac.uk/data/
 * http://www.meetup.com/Africa-Open-Data/events/195684502/
+* http://data.opendatasupport.eu/describe/catalog/gr/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
