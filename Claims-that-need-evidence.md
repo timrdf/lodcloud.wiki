@@ -1,5 +1,7 @@
 #### On size (and growth)
 
+"Although the cloud of Linked Open Data has been growing continuously for several years" -[Learning from Linked Open Data Usage: Patterns & Metrics](http://richard.cyganiak.de/2008/papers/lod-usage-websci2010.pdf) 2010
+
 The LOD Cloud had 2 billion triples and 3 million interlinks among 34 datasets on March 31, 2008. -[Hausenblas 2008](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.190.7364)
 
 "Since the launch of lingvoj.org in 2007, the linked data cloud has grown at a steady pace, and a growing number of URI sets have been published to identify human languages." -[Bernard Vatant](http://datahub.io/dataset/lingvoj)
