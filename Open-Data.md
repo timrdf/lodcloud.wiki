@@ -24,6 +24,7 @@
 * http://www.meetup.com/Africa-Open-Data/events/195684502/
 * http://data.opendatasupport.eu/describe/catalog/gr/
 * http://blogs.getty.edu/iris/getty-thesaurus-of-geographic-names-released-as-linked-open-data/
+* http://linkedup-challenge.org/
 
 Challenges:
 * http://sites.nationalacademies.org/PGA/brdi/PGA_085255
