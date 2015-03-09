@@ -1,6 +1,6 @@
 ### What is first
 
-* [[Survey 1 2013 Jun 22]]
+* [[Survey 1 2013 Jun 22]] survey finds the named graphs in SPARQL endpoints listed for datasets in the lodcloud group (a smaller subset of the one done below).
 
 ### What we will cover
 
