@@ -4,7 +4,7 @@
 * **Jun 2013**, [Survey 1](https://github.com/timrdf/lodcloud/wiki/Survey-1-2013-Jun-22-methods) ran epochs for 337 [lodcloud group](http://datahub.io/group/lodcloud) and 902 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
 * **Jun 2013**, [Survey 2](https://github.com/timrdf/lodcloud/wiki/Survey-2-2013-Jun-22-methods) ran an epoch for 900 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
 * **Feb 2014**, [IPAW 2014 The State of the Linked PROV Cloud](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014#2-the-state-of-the-linked-prov-cloud) uses a custom [retrieval trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#1-retrieval-triggers) (instead of doing a DataFAQs epoch) to find PROV terms in OpenLink's LOD Cache SPARQL endpoint.
-* **Apr 2014**, [Wave of Arrivals](https://github.com/timrdf/lodcloud/wiki/Analysis:-lodcloud-wave-of-arrivals) ran an epoch for [lodcloud group](http://datahub.io/group/lodcloud) and an epoch for [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets.
+* **Apr 2014**, [Wave of Arrivals](https://github.com/timrdf/lodcloud/wiki/Analysis:-lodcloud-wave-of-arrivals) ran an epoch for [lodcloud group](http://datahub.io/group/lodcloud) and an epoch for [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets to produce the bar chart at http://lodcloud.tw.rpi.edu/lodcloud-wave-of-arrivals
 
 ### What we will cover
 
