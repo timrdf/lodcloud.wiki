@@ -10,6 +10,3 @@ This survey gathers the named graphs defined in the SPARQL endpoints of any data
 [Methods for this survey](Survey 2 2013 Jun 22 methods)
 
 ### What is next
-
-
-* [[Survey 1 2013 Jun 22]]
