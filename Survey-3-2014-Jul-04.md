@@ -6,6 +6,9 @@
 * **Feb 2014**, [IPAW 2014 The State of the Linked PROV Cloud](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014#2-the-state-of-the-linked-prov-cloud) uses a custom [retrieval trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#1-retrieval-triggers) (instead of doing a DataFAQs epoch) to find PROV terms in OpenLink's LOD Cache SPARQL endpoint.
 * **Apr 2014**, [Wave of Arrivals](https://github.com/timrdf/lodcloud/wiki/Analysis:-lodcloud-wave-of-arrivals) ran a epochs for [lodcloud group](http://datahub.io/group/lodcloud) datasets and for [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets to produce the bar chart at http://lodcloud.tw.rpi.edu/lodcloud-wave-of-arrivals.
 
+<a href="https://github.com/timrdf/lodcloud/blob/master/doc/datafaqs-applied-to-lodcloud.pdf?raw=true">
+<img src="https://github.com/timrdf/lodcloud/blob/master/doc/datafaqs-applied-to-lodcloud.pdf?raw=true"/></a>
+
 ### What we will cover
 
 This page describes how we recreated [The Linking Open Data cloud diagram](http://lod-cloud.net/) from scratch for the those datasets already in [lodcloud group](http://datahub.io/group/lodcloud). We go further to visualize the full 900 [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets and analyzing the edit history of the datahub.io entries for each of the datasets.
