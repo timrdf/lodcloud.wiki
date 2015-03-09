@@ -1,3 +1,9 @@
+### The data
+
+[source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24) contains the materials, which draws from http://lodcloud.tw.rpi.edu/sparql's GRAPHS `http://purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07` and `http://purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-Apr-22` and groups by month.
+
+### The view
+
 This page describes how http://lodcloud.tw.rpi.edu/lodcloud-wave-of-arrivals was implemented using [LODSPeaKr](https://github.com/alangrafu/lodspeakr/wiki).
 
 Based on [how to set up a service](https://github.com/alangrafu/lodspeakr/wiki/Example%3A-How-to-set-up-a-service), we created a stub service as the production user:
