@@ -2,7 +2,7 @@
 
 [source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24) contains the materials to draw from DataFAQs epochs in http://lodcloud.tw.rpi.edu/sparql's GRAPHs `http://purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07` and `http://purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-Apr-22` and groups them by their month of creation.
 
-The materials for the DataFAQs epochs are probably [source/datahub-io/lod-tag/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag/version/faqt-brick) and [source/datahub-io/lodcloud-group/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lodcloud-group/version/faqt-brick), respectively.
+The materials for the DataFAQs epochs above are probably [source/datahub-io/lod-tag/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lod-tag/version/faqt-brick) and [source/datahub-io/lodcloud-group/version/faqt-brick](https://github.com/timrdf/lodcloud/tree/master/data/source/datahub-io/lodcloud-group/version/faqt-brick), respectively.
 
 ### The view
 
