@@ -1,6 +1,6 @@
 ### The data
 
-[source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24) contains the materials, which draws from http://lodcloud.tw.rpi.edu/sparql's GRAPHS `http://purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07` and `http://purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-Apr-22` and groups by month.
+[source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24](https://github.com/timrdf/lodcloud/tree/master/data/source/us/lodcloud-wave-of-arrivals/version/2014-Apr-24) contains the materials to draw from DataFAQs epochs within http://lodcloud.tw.rpi.edu/sparql's GRAPHs `http://purl.org/twc/lodcloud/source/us/dataset/lod-tag/version/2014-04-07` and `http://purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-Apr-22` and groups them by their month of creation.
 
 ### The view
 
