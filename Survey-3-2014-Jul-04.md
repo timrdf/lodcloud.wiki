@@ -7,7 +7,7 @@
 * **Apr 2014**, [Wave of Arrivals](https://github.com/timrdf/lodcloud/wiki/Analysis:-lodcloud-wave-of-arrivals) ran a epochs for [lodcloud group](http://datahub.io/group/lodcloud) datasets and for [tagged 'lod'](http://datahub.io/dataset?tags=lod) datasets to produce the bar chart at http://lodcloud.tw.rpi.edu/lodcloud-wave-of-arrivals.
 
 <a href="https://github.com/timrdf/lodcloud/blob/master/doc/datafaqs-applied-to-lodcloud.pdf?raw=true">
-<img src="https://github.com/timrdf/lodcloud/blob/master/doc/datafaqs-applied-to-lodcloud.pdf?raw=true"/></a>
+<img src="https://github.com/timrdf/lodcloud/blob/master/doc/datafaqs-applied-to-lodcloud.png?raw=true"/></a>
 
 ### What we will cover
 
