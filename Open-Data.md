@@ -1,3 +1,4 @@
+* http://opendatainstitute.org/blog/public-draft-of-the-open-data-maturity-model
 * http://www.scoop.it/t/open-knowledge
 * data.gov.au (CKAN)
 * data.nsw.gov.au (CKAN), and 
