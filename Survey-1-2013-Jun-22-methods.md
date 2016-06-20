@@ -33,7 +33,7 @@ The emails are organized in the `source/` directory according to whether or not 
 * `source/tagged-lod/not-contactable/is-in-lodcloud`
 * `source/tagged-lod/not-contactable/not-in-lodcloud`
 
-Because the emails were generated on the server, but we want to store them on our laptop, the local retrieval script [retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/2013-Jul-03/retrieve.sh) creates a version of the dataset from the temporary dump file that is created on the server. This needed to be done to bypass our traditional provenance- and archive-intensive publishing procedure and version controlling through GitHub, since we needed to avoid publishing the contact information. (see `THERE-IS-MORE-DATA-HERE.readme` for discussion) The [counts.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/counts.sh) script, when run from the conversion cockpit, counts the number of surveys in each partition:
+Because the emails were generated on the server, but we want to store them on our laptop, the local retrieval script [retrieve.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/2013-Jul-03/retrieve.sh) creates a version of the dataset from the temporary dump file that is created on the server. This needed to be done to bypass our traditional provenance- and archive-intensive publishing procedure and version controlling through GitHub, since we needed to avoid publishing the contact information. The [counts.sh](https://github.com/timrdf/lodcloud/blob/master/data/source/datahub-io/lod-tag-and-lodcloud-group-contacts/version/counts.sh) script, when run from the conversion cockpit, counts the number of surveys in each partition:
 
 ```
 bash-3.2$ pwd
@@ -52,7 +52,7 @@ bash-3.2$ ../counts.sh
            14 in lodcloud
 ```
 
-The survey emails in `manual/todo/` were copied from `source/`, then sent manually via email, and then placed into `manual/done/` directory. These files are available on the unpublished `sending-survey-1` branch on our local laptop. It took about two hours for one person to email the 758 surveys.
+The survey emails in `manual/todo/` were copied from `source/`, then sent manually via email, and then placed into `manual/done/` directory. These files are available on the unpublished `sending-survey-1` branch on our local laptop (see `THERE-IS-MORE-DATA-HERE.readme` for details). It took about two hours for one person to email the 758 surveys.
 
 ##### Archiving the raw email responses ("us/survey-1-responses")
 
